@@ -16,12 +16,14 @@
       <span class="square-num">{{ square }}</span>
 
       <!-- Ficha del Jugador -->
-      @if (square === currentPosition) {
+      @for (player of players; track player) {
+      @if (square === player.currentPosition) {
       <div class="player-token" [class]="getSquareColorClass(square)">🧙‍♂️</div>
+      }
       }
 
       <!-- Icono de casilla especial si el jugador no está encima -->
-      @if (getSquareType(square) !== 'normal' && square !== currentPosition) {
+      @if (getSquareType(square) !== 'normal' && square !== players[0].currentPosition) {
       <div class="special-icon">
         {{ getSquareIcon(square) }}
       </div>
@@ -71,3 +73,12 @@
   [correctAnswer]="currentCorrectAnswer"
   (close)="handleModalClose($event)"
 ></app-card-modal>
+
+<!-- Panel de información de jugadores -->
+<div class="player-info">
+  @for (player of players; track player) {
+  <h3>Jugador {{ player.name }}</h3>
+  <p>Posición Actual: {{ player.currentPosition }}</p>
+  <p>Número de Turnos: {{ player.turnCount }}</p>
+  }
+</div>
