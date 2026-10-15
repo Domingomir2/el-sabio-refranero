@@ -1,0 +1,62 @@
+<div class="bingo-container">
+  <header class="bingo-header">
+    <div class="header-badge">🎯 Bingo Refranero</div>
+    <h2>Tu Cartón de Refranes</h2>
+    <p class="status-text">{{ statusMessage() }}</p>
+  </header>
+
+  @if (isLoading()) {
+  <div class="loading-state">
+    <p>Generando cartón de Bingo...</p>
+  </div>
+  } @else {
+  <main class="bingo-content">
+    <!-- Refrán extraído del bombo -->
+    @if (currentCalledProverb()) {
+    <div class="bombo-display">
+      <span class="bombo-label">Último refrán:</span>
+      <p class="bombo-text">"{{ currentCalledProverb()?.proverbText }}"</p>
+    </div>
+    }
+
+    <!-- Grid 3x3 del Cartón -->
+    <div class="bingo-grid">
+      @for (row of board; track $index) {
+      <div class="bingo-row">
+
+        <!-- 💡 SOLUCIÓN: Cambiamos "track cell.proverb.id" por "track $index" -->
+        @for (cell of row; track $index) {
+        <div
+          class="bingo-cell"
+          [class.marked]="cell.marked"
+          [class.actual]="testActual(cell)"
+          (click)="toggleCell(cell)"
+        >
+          <p class="cell-text">{{ cell.proverb?.id }} {{ cell.proverb?.proverbText }}</p>
+          @if (cell.marked) {
+          <span class="stamp">✔</span>
+          }
+        </div>
+        }
+
+      </div>
+      }
+    </div>
+
+    <!-- Panel de Acciones -->
+    <div class="actions-panel">
+      <button
+        class="btn-draw"
+        (click)="drawProverb()"
+        [disabled]="hasBingo"
+      >
+        🎲 Extraer Refrán
+      </button>
+
+      <button class="btn-reset" (click)="generateBoard()">
+        🔄 Nuevo Cartón
+      </button>
+    </div>
+  </main>
+  }
+</div>

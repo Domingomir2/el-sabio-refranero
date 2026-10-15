@@ -1,0 +1,73 @@
+<div class="game-container">
+  <header class="game-header">
+    <div class="header-badge">🎲 El Sabio Refranero</div>
+    <p class="status-msg">{{ eventMessage }}</p>
+  </header>
+
+  <!-- Tablero Grid interactivo -->
+  <main class="board-grid">
+    @for (square of boardSquares; track square) {
+    <div
+      class="square"
+      [class.active]="square === currentPosition"
+      [class.special]="getSquareType(square) === 'special'"
+      [class.goal]="getSquareType(square) === 'goal'"
+    >
+      <span class="square-num">{{ square }}</span>
+
+      <!-- Ficha del Jugador -->
+      @if (square === currentPosition) {
+      <div class="player-token" [class]="getSquareColorClass(square)">🧙‍♂️</div>
+      }
+
+      <!-- Icono de casilla especial si el jugador no está encima -->
+      @if (getSquareType(square) !== 'normal' && square !== currentPosition) {
+      <div class="special-icon">
+        {{ getSquareIcon(square) }}
+      </div>
+      }
+    </div>
+    }
+  </main>
+
+  <!-- Panel de control (Dado y Botón) -->
+  <footer class="controls-panel">
+    <div class="dice-display">
+      <span class="dice-value">
+        @if (lastDiceRoll) {
+          {{ lastDiceRoll }}
+        } @else {
+          🎲
+        }
+      </span>
+    </div>
+
+    <button
+      class="btn-roll"
+      (click)="rollDice()"
+      [disabled]="isRolling() || isWin()"
+    >
+      @if (isRolling()) {
+      Tirando...
+      } @else {
+      Tirar Dado
+      }
+    </button>
+    <button
+      class="btn-roll"
+      (click)="reset()"
+      [disabled]="!isWin()"
+    >
+      Reiniciar Partida
+    </button>
+  </footer>
+</div>
+
+<!-- Modal de Retos / Refranes Incompletos -->
+<app-card-modal
+  [isOpen]="isModalOpen()"
+  [proverbText]="currentProverbText"
+  [options]="currentOptions"
+  [correctAnswer]="currentCorrectAnswer"
+  (close)="handleModalClose($event)"
+></app-card-modal>

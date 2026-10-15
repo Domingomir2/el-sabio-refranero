@@ -1,0 +1,53 @@
+<div class="riddles-container">
+  <header class="riddles-header">
+    <div class="header-top">
+      <span class="badge-round">💡 Adivinanzas</span>
+      <span class="score-badge">Puntos: {{ score }}</span>
+    </div>
+    <h2>¿Qué palabra falta?</h2>
+  </header>
+
+  <div *ngIf="isLoading" class="loading-state">
+    <p>Cargando refrán...</p>
+  </div>
+
+  <main *ngIf="!isLoading && currentProverb" class="riddle-card">
+    <div class="proverb-box">
+      <p class="proverb-text">" {{ currentProverb.proverbText }}"</p>
+      <p *ngIf="currentProverb.hint" class="hint-text">💡 Pista: {{ currentProverb.hint }}</p>
+    </div>
+
+    <!-- Formulario de Respuesta -->
+    <div class="answer-section">
+      <input
+        type="text"
+        class="answer-input"
+        placeholder="Escribe la palabra faltante..."
+        [(ngModel)]="userAnswer"
+        [disabled]="validationResult !== null"
+        (keyup.enter)="submitAnswer()"
+      />
+
+      <button
+        *ngIf="validationResult === null"
+        class="btn-primary"
+        (click)="submitAnswer()"
+        [disabled]="!userAnswer.trim()"
+      >
+        Comprobar
+      </button>
+    </div>
+
+    <!-- Feedback de respuesta -->
+    <div *ngIf="validationResult" class="feedback-card" [class.success]="validationResult.correct" [class.error]="!validationResult.correct">
+      <p class="feedback-msg">
+        {{ validationResult.correct ? '🎉 ¡Correcto!' : '❌ Incorrecto' }}
+      </p>
+      <p class="feedback-detail">{{ validationResult.message }}</p>
+
+      <button class="btn-next" (click)="nextProverb()">
+        Siguiente Refrán ➔
+      </button>
+    </div>
+  </main>
+</div>

@@ -1,0 +1,182 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  min-height: 100vh;
+  justify-content: space-between;
+
+  .game-header {
+    text-align: center;
+    margin-bottom: 0.5rem;
+
+    .header-badge {
+      display: inline-block;
+      background-color: #fef5e7;
+      color: #e67e22;
+      padding: 0.3rem 0.8rem;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 0.85rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .status-msg {
+      font-size: 0.9rem;
+      color: #555;
+      margin-top: 0.25rem;
+      min-height: 2.2rem;
+      font-weight: 500;
+    }
+  }
+
+  .board-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.6rem;
+    margin: 1rem 0;
+
+    .square {
+      position: relative;
+      aspect-ratio: 1;
+      background-color: #f8f9fa;
+      border: 2px solid #dfe4ea;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .square-num {
+        position: absolute;
+        top: 4px;
+        left: 6px;
+        font-size: 0.75rem;
+        color: #a4b0be;
+        font-weight: bold;
+      }
+
+      .player-token {
+        font-size: 2rem;
+        animation: pop 0.3s ease;
+        z-index: 2;
+      }
+
+      .special-icon {
+        font-size: 1.4rem;
+        opacity: 0.8;
+      }
+
+      &.special {
+        background-color: #fef9e7;
+        border-color: #f1c40f;
+      }
+
+      &.goal {
+        background-color: #e8f8f5;
+        border-color: #27ae60;
+      }
+
+      &.active {
+        background-color: #ebf5fb;
+        border-color: #3498db;
+        box-shadow: 0 0 10px rgba(52, 152, 219, 0.3);
+      }
+    }
+  }
+
+  .controls-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 0.5rem;
+
+    .dice-display {
+      width: 65px;
+      height: 65px;
+      background-color: #ffffff;
+      border: 3px solid #e67e22;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(230, 126, 34, 0.2);
+    }
+
+    .btn-roll {
+      width: 100%;
+      padding: 0.95rem;
+      font-size: 1.05rem;
+      font-weight: bold;
+      color: white;
+      background-color: #e67e22;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(230, 126, 34, 0.3);
+
+      &:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
+
+      &:active {
+        transform: scale(0.98);
+      }
+    }
+  }
+}
+
+@keyframes pop {
+  0% { transform: scale(0.5); }
+  100% { transform: scale(1); }
+}
+
+.btn-bingo-open {
+  margin-top: 0.6rem;
+  background-color: #f39c12;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.85rem;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(243, 156, 18, 0.3);
+  transition: background 0.2s;
+
+  &:hover {
+    background-color: #d68910;
+  }
+}
+
+/* Clases de color para el contenedor de la ficha o casilla */
+.mago-azul {
+  background-color: rgba(59, 130, 246, 0.2); /* Azul translúcido */
+  border: 2px solid #3b82f6;
+  border-radius: 50%;
+  padding: 4px;
+}
+
+.mago-verde {
+  background-color: rgba(34, 197, 94, 0.2);  /* Verde translúcido */
+  border: 2px solid #22c55e;
+  border-radius: 50%;
+  padding: 4px;
+}
+
+.mago-morado {
+  background-color: rgba(168, 85, 247, 0.2); /* Morado translúcido */
+  border: 2px solid #a855f7;
+  border-radius: 50%;
+  padding: 4px;
+}
+
+.mago-gris {
+  background-color: rgba(107, 114, 128, 0.2); /* Gris translúcido */
+  border: 2px solid #6b7280;
+  border-radius: 50%;
+  padding: 4px;
+}
+

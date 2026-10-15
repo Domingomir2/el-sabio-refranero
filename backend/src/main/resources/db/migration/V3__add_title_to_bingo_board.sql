@@ -1,0 +1,1 @@
+--ALTER TABLE bingo_board ADD COLUMN title VARCHAR(255);

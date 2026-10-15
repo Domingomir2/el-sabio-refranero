@@ -1,0 +1,36 @@
+<div class="mobile-frame">
+  <!-- Header Superior -->
+  <header class="app-header">
+    <div class="header-content">
+      <span class="app-title">El Sabio Refranero</span>
+    </div>
+  </header>
+
+  <!-- Contenido Principal con Router Outlet -->
+  <main class="main-content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <!-- Navegación Inferior Mobile-First -->
+  <nav class="bottom-nav">
+    <a routerLink="/home" class="nav-item" [class.active]="isActive('/home')">
+      <span class="nav-icon">🏠</span>
+      <span class="nav-label">Inicio</span>
+    </a>
+
+    <a routerLink="/sabio" class="nav-item" [class.active]="isActive('/sabio')">
+      <span class="nav-icon">🎲</span>
+      <span class="nav-label">El Sabio</span>
+    </a>
+
+    <a routerLink="/riddles" class="nav-item" [class.active]="isActive('/riddles')">
+      <span class="nav-icon">💡</span>
+      <span class="nav-label">Adivinanzas</span>
+    </a>
+
+    <a routerLink="/bingo" class="nav-item" [class.active]="isActive('/bingo')">
+      <span class="nav-icon">🎯</span>
+      <span class="nav-label">Bingo</span>
+    </a>
+  </nav>
+</div>

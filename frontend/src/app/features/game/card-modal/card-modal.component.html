@@ -1,0 +1,50 @@
+<div class="modal-backdrop" *ngIf="isOpen">
+  <div class="modal-card">
+    <div class="modal-header">
+      <span class="badge-card">💡 Prueba de Sabiduría</span>
+    </div>
+
+    <div class="modal-body">
+      <p class="proverb-prompt">Completa el siguiente refrán:</p>
+      <h3 class="proverb-title">"{{ proverbText }}"</h3>
+
+      <div class="options-list">
+        <button
+          *ngFor="let option of options"
+          class="option-btn"
+          [class.selected]="selectedOption() === option"
+          [class.correct]="isAnswered() && option === correctAnswer"
+          [class.incorrect]="isAnswered() && selectedOption() === option && !isCorrect()"
+          (click)="selectOption(option)"
+          [disabled]="isAnswered()"
+        >
+          {{ option }}
+        </button>
+      </div>
+
+      <!-- Mensaje de retroalimentación -->
+      <div *ngIf="isAnswered()" class="feedback-msg" [class.success]="isCorrect()" [class.error]="!isCorrect()">
+        {{ isCorrect() ? '¡Correcto! Has demostrado tu sabiduría refranera.' : '¡Incorrecto! La respuesta correcta era: ' + correctAnswer }}
+      </div>
+    </div>
+
+    <div class="modal-footer">
+      <button
+        *ngIf="!isAnswered()"
+        class="btn-submit"
+        [disabled]="!selectedOption()"
+        (click)="submitAnswer()"
+      >
+        Comprobar Respuesta
+      </button>
+
+      <button
+        *ngIf="isAnswered()"
+        class="btn-continue"
+        (click)="onCloseModal()"
+      >
+        Continuar Juego
+      </button>
+    </div>
+  </div>
+</div>

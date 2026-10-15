@@ -1,0 +1,1 @@
+ALTER TABLE bingo_board_proverb ALTER COLUMN proverb_id TYPE BIGINT;

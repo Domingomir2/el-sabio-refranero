@@ -1,0 +1,82 @@
+.mobile-frame {
+  display: flex;
+  flex-direction: column;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: #ffffff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow-x: hidden;
+
+  .app-header {
+    height: 56px;
+    background-color: var(--primary-color, #2c3e50);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    .header-content {
+      .app-title {
+        font-size: 1.15rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+      }
+    }
+  }
+
+  .main-content {
+    flex: 1;
+    padding-bottom: 64px; /* Espacio para que el menú inferior no solape el contenido */
+  }
+
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    max-width: 480px;
+    height: 60px;
+    background-color: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 100;
+
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: #95a5a6;
+      font-size: 0.75rem;
+      width: 25%;
+      height: 100%;
+      transition: color 0.2s ease;
+
+      .nav-icon {
+        font-size: 1.3rem;
+        margin-bottom: 2px;
+      }
+
+      .nav-label {
+        font-weight: 600;
+      }
+
+      &.active {
+        color: var(--secondary-color, #e67e22);
+
+        .nav-icon {
+          transform: scale(1.1);
+          transition: transform 0.2s ease;
+        }
+      }
+    }
+  }
+}

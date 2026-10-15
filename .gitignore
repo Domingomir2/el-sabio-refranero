@@ -1,0 +1,61 @@
+# =========================================
+# GENERAL / OS
+# =========================================
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# =========================================
+# BACKEND (Spring Boot / Maven / Gradle)
+# =========================================
+/backend/target/
+/backend/build/
+/backend/.gradle/
+/backend/out/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# =========================================
+# FRONTEND (Angular / Node.js)
+# =========================================
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.angular/
+/frontend/out-tsc/
+/frontend/yarn-error.log
+/frontend/package-lock.json (opcional, mejor mantenerlo si usas npm)
+
+# =========================================
+# MOBILE WRAPPER (Capacitor / Cordova / Android / iOS)
+# =========================================
+/mobile-wrapper/node_modules/
+/mobile-wrapper/dist/
+/mobile-wrapper/www/
+/mobile-wrapper/platforms/
+/mobile-wrapper/plugins/
+/mobile-wrapper/android/.gradle/
+/mobile-wrapper/android/app/build/
+/mobile-wrapper/android/local.properties
+/mobile-wrapper/ios/DerivedData/
+/mobile-wrapper/ios/*.xcodeproj/project.xcworkspace/
+/mobile-wrapper/ios/*.xcodeproj/xcuserdata/
+.aider*
+.env
+.env
+.env
+.env
+.env
+.env
+.env
+.env
+.env
+.env

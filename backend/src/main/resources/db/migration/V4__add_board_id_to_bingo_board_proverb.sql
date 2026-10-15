@@ -1,0 +1,3 @@
+--ALTER TABLE bingo_board_proverb ADD COLUMN board_id BIGINT;
+-- Si necesitas relacionarla con la tabla bingo_board:
+-- ALTER TABLE bingo_board_proverb ADD CONSTRAINT fk_bingo_board FOREIGN KEY (board_id) REFERENCES bingo_board(id);

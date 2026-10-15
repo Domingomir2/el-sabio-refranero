@@ -1,0 +1,39 @@
+<div class="home-container">
+  <header class="home-header">
+    <div class="logo-badge">📖</div>
+    <h1 class="title">El Sabio Refranero</h1>
+    <p class="subtitle">Aprende, juega y demuestra tus conocimientos sobre el refranero popular</p>
+  </header>
+
+  <main class="game-modes">
+    <!-- Modo 1: Sabio Refranero (Tablero Oca) -->
+    <div class="card-mode sabio-mode" (click)="navigateToGame('sabio')">
+      <div class="card-icon">🎲</div>
+      <div class="card-content">
+        <h2>El Sabio Refranero</h2>
+        <p>Recorre el tablero tipo Oca respondiendo refranes y evitando casillas trampa.</p>
+      </div>
+      <span class="chevron">➔</span>
+    </div>
+
+    <!-- Modo 2: Bingo Refranero -->
+    <div class="card-mode bingo-mode" (click)="navigateToGame('bingo')">
+      <div class="card-icon">🎯</div>
+      <div class="card-content">
+        <h2>Bingo Refranero</h2>
+        <p>Canta línea y bingo completando las frases de tu cartón de refranes.</p>
+      </div>
+      <span class="chevron">➔</span>
+    </div>
+
+    <!-- Modo 3: Adivinanzas -->
+    <div class="card-mode riddles-mode" (click)="navigateToGame('riddles')">
+      <div class="card-icon">💡</div>
+      <div class="card-content">
+        <h2>Adivinanzas</h2>
+        <p>Descubre la palabra oculta de cada refrán a partir de las pistas.</p>
+      </div>
+      <span class="chevron">➔</span>
+    </div>
+  </main>
+</div>
