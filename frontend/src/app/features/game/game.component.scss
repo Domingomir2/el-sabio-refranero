@@ -1,0 +1,12 @@
+/* Estilos para mostrar la ubicación de las fichas de los jugadores */
+.player-position {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+}
+
+.player-position span {
+  font-size: 1.2em;
+  font-weight: bold;
+}

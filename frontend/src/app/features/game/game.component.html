@@ -1,0 +1,6 @@
+<div>
+  <h1>Game Session</h1>
+  <p>Current Player: {{ gameSession.currentPlayer + 1 }}</p>
+  <p>Current Position: {{ gameSession.playerPositions[gameSession.currentPlayer] }}</p>
+  <button (click)="rollDice()">Roll Dice</button>
+</div>
