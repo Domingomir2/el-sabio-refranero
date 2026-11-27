@@ -33,6 +33,18 @@ esa carpeta en un hosting estático y configura el fallback de navegación de la
 SPA para que las rutas desconocidas, como `/sabio`, `/riddles` y `/bingo`,
 sirvan `index.html`.
 
+## Publicación en GitHub Pages
+
+El workflow `.github/workflows/deploy-pages.yml` compila y publica la aplicación
+automáticamente al hacer push a `master` o al ejecutarlo manualmente desde
+GitHub Actions. Genera el build con la ruta base del repositorio y copia
+`index.html` como `404.html` para que las rutas de Angular funcionen al abrirlas
+directamente.
+
+En GitHub, selecciona **Settings → Pages → Build and deployment → GitHub
+Actions**. Tras finalizar correctamente el workflow, la aplicación estará en
+<https://domingomir2.github.io/el-sabio-refranero/>.
+
 ## Pruebas
 
 ```bash
