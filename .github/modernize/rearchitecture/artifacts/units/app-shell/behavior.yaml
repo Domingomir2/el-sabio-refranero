@@ -1,0 +1,21 @@
+unit: app-shell
+side_effects:
+  - source_loc: "frontend/src/app/layout/layout.component.ts:14"
+    effect: "Updates the shared player count to 1–4."
+    must_preserve: true
+  - source_loc: "frontend/src/app/layout/layout.component.html:38"
+    effect: "Changes router destination through bottom navigation."
+    must_preserve: true
+branches:
+  - source_loc: "frontend/src/app/layout/layout.component.ts:17"
+    condition: "count < 1"
+    behavior: "Coerce player count to 1."
+    must_preserve: true
+error_paths: []
+concurrency:
+  model: event-loop
+  tx_boundary:
+    source_loc: "frontend/src/app/layout/layout.component.ts:14"
+    scope: "Single Angular signal mutation."
+    isolation: "not applicable"
+    must_preserve: true

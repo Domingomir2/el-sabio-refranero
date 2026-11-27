@@ -12,6 +12,15 @@
     .logo-badge {
       font-size: 3.5rem;
       margin-bottom: 0.5rem;
+      display: flex;             // Convierte el contenedor en caja flexible
+      align-items: center;       // Centra verticalmente el contenido
+      justify-content: center;   // Centra horizontalmente el contenido
+      .logo-img {
+          height: 32px;            // O el tamaño que necesites
+          width: auto;             // Mantiene la proporción original
+          vertical-align: middle;  // Asegura que no se desalinee si hay texto al lado
+          display: inline-block;
+        }
     }
 
     .title {

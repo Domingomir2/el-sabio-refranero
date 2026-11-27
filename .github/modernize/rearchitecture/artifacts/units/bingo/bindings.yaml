@@ -1,0 +1,15 @@
+unit: bingo
+bindings:
+  - type: route-declaration
+    name: "/bingo"
+    source_loc: "frontend/src/app/app.routes.ts:17"
+    target: "BingoBoardComponent"
+    must_appear_in_target: true
+    notes: "Routed under the layout."
+  - type: di-registration
+    name: "ProverbService"
+    source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:29"
+    target: "ProverbService"
+    must_appear_in_target: true
+    notes: "Target service must provide 9-record board data and 1-record draws."
+runtime_config: []

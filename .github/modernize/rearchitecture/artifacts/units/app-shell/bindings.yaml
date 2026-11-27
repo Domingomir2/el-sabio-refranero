@@ -1,0 +1,15 @@
+unit: app-shell
+bindings:
+  - type: route-declaration
+    name: "LayoutComponent children"
+    source_loc: "frontend/src/app/app.routes.ts:10"
+    target: "LayoutComponent + RouterOutlet"
+    must_appear_in_target: true
+    notes: "All functional pages render beneath the shell."
+  - type: di-registration
+    name: "PlayerService"
+    source_loc: "frontend/src/app/layout/layout.component.ts:12"
+    target: "PlayerService"
+    must_appear_in_target: true
+    notes: "Preserve shared signal-based player count."
+runtime_config: []

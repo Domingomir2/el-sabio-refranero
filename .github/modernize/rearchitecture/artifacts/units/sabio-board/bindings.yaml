@@ -1,0 +1,21 @@
+unit: sabio-board
+bindings:
+  - type: route-declaration
+    name: "/sabio"
+    source_loc: "frontend/src/app/app.routes.ts:15"
+    target: "SabioGameComponent"
+    must_appear_in_target: true
+    notes: "Routed under the application layout."
+  - type: di-registration
+    name: "GameService"
+    source_loc: "frontend/src/app/features/game/sabio-game.component.ts:62"
+    target: "GameService"
+    must_appear_in_target: true
+    notes: "Target service must remain injectible and expose DiceRollResult/ProverbChallenge-compatible observables."
+  - type: di-registration
+    name: "PlayerService"
+    source_loc: "frontend/src/app/features/game/sabio-game.component.ts:63"
+    target: "PlayerService"
+    must_appear_in_target: true
+    notes: "Preserve signal-driven 1–4 player state."
+runtime_config: []

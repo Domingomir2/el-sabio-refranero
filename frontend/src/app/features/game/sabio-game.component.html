@@ -9,25 +9,39 @@
     @for (square of boardSquares; track square) {
     <div
       class="square"
-      [class.active]="square === currentPosition"
+      [class.active]="isPlayerOnSquare(square)"
       [class.special]="getSquareType(square) === 'special'"
       [class.goal]="getSquareType(square) === 'goal'"
     >
-      <span class="square-num">{{ square }}</span>
-
-      <!-- Ficha del Jugador -->
-      @for (player of players; track player) {
-      @if (square === player.currentPosition) {
-      <div class="player-token" [class]="getSquareColorClass(square)">🧙‍♂️</div>
+      @if (square === 0) {
+        <span class="square-num">SALIDA</span>
       }
+      @else
+      {
+      @if (square !== 47) {
+        <span class="square-num">{{ square }}</span>
+        }
+        @else
+        {
+        <span class="square-num">META</span>
+        }
       }
 
-      <!-- Icono de casilla especial si el jugador no está encima -->
-      @if (getSquareType(square) !== 'normal' && square !== players[0].currentPosition) {
-      <div class="special-icon">
+      <!-- Icono de casilla especial GRANDE si ningún jugador está en ella -->
+      @if ((square === 0 || getSquareType(square) !== 'normal') && getPlayersCountOnSquare(square) === 0) {
+      <div class="special-icon-large">
         {{ getSquareIcon(square) }}
       </div>
       }
+
+      <!-- Contenedor de fichas de jugadores con clase dinámica según cuántos hay -->
+      <div class="tokens-container" [ngClass]="'tokens-' + getPlayersCountOnSquare(square)">
+        @for (player of players; track player) {
+        @if (square === player.currentPosition) {
+        <div class="player-token" [ngClass]="'player-token-' + player.id" [title]="player.name">🧙‍♂️</div>
+        }
+        }
+      </div>
     </div>
     }
   </main>
@@ -75,10 +89,10 @@
 ></app-card-modal>
 
 <!-- Panel de información de jugadores -->
-<div class="player-info">
+<!--div class="player-info">
   @for (player of players; track player) {
   <h3>Jugador {{ player.name }}</h3>
   <p>Posición Actual: {{ player.currentPosition }}</p>
   <p>Número de Turnos: {{ player.turnCount }}</p>
   }
-</div>
+</div-->

@@ -1,0 +1,3786 @@
+{
+  "proverbs": [
+    {
+      "id": 1,
+      "text": "Haz el bien",
+      "correct_answer": "y no mires a quien.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 2,
+      "text": "Año de nieves",
+      "correct_answer": "año de bienes.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 3,
+      "text": "Cada día un grano pon",
+      "correct_answer": "y harás un montón.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 4,
+      "text": "De la mar el mero",
+      "correct_answer": "y de la tierra el cordero.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 5,
+      "text": "Antes de hacer nada",
+      "correct_answer": "consúltalo con la almohada.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 6,
+      "text": "A caballo regalado",
+      "correct_answer": "no le mires el diente.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 7,
+      "text": "Buenas palabras y buenos modales",
+      "correct_answer": "todas las puertas abren.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 8,
+      "text": "Nunca llueve",
+      "correct_answer": "a gusto de todos.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 9,
+      "text": "Ningún jorobado",
+      "correct_answer": "se ve su joroba.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 10,
+      "text": "El aire convierte",
+      "correct_answer": "el vino en vinagre.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 11,
+      "text": "A falta de pan",
+      "correct_answer": "buenas son tortas.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 12,
+      "text": "Bueno y breve",
+      "correct_answer": "dos veces bueno.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 13,
+      "text": "Un sitio para cada cosa",
+      "correct_answer": "y cada cosa en su sitio.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 14,
+      "text": "En cada refrán",
+      "correct_answer": "tienes una verdad.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 15,
+      "text": "El borriquillo por delante",
+      "correct_answer": "para que no se espante.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 16,
+      "text": "A buen entendedor",
+      "correct_answer": "pocas palabras bastan.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 17,
+      "text": "Rectificar",
+      "correct_answer": "es de sabios.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 18,
+      "text": "Cada maestrillo",
+      "correct_answer": "tiene su librillo.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 19,
+      "text": "Más vale tarde",
+      "correct_answer": "que nunca.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 20,
+      "text": "A lo hecho",
+      "correct_answer": "pecho.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 21,
+      "text": "A cada pajarillo",
+      "correct_answer": "le gusta su nidillo.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 22,
+      "text": "Paso a paso",
+      "correct_answer": "se va lejos.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 23,
+      "text": "No hay peor sordo",
+      "correct_answer": "que el que no quiere oír.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 24,
+      "text": "Ojos que no ven",
+      "correct_answer": "corazón que no siente.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 25,
+      "text": "Salió peor el remedio",
+      "correct_answer": "que la enfermedad.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 26,
+      "text": "Honra merece",
+      "correct_answer": "quien a los suyos se parece.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 27,
+      "text": "No por mucho madrugar",
+      "correct_answer": "amanece más temprano.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 28,
+      "text": "Hombre prevenido",
+      "correct_answer": "vale por dos.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 29,
+      "text": "Agua que no has de beber",
+      "correct_answer": "déjala correr.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 30,
+      "text": "La fe",
+      "correct_answer": "mueve montañas.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 31,
+      "text": "Nunca es tarde",
+      "correct_answer": "si la dicha es buena.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 32,
+      "text": "Manitas que no dais",
+      "correct_answer": "¿qué esperáis?",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 33,
+      "text": "Cada palo",
+      "correct_answer": "que aguante su vela.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 34,
+      "text": "Juego y bebida",
+      "correct_answer": "casa perdida.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 35,
+      "text": "El saber",
+      "correct_answer": "no ocupa lugar.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 36,
+      "text": "Si afán tienes de llegar",
+      "correct_answer": "despacito debes andar.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 37,
+      "text": "Boca que dice verdades",
+      "correct_answer": "temida es en todas partes.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 38,
+      "text": "Cada uno en su casa",
+      "correct_answer": "y Dios en la de todos.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 39,
+      "text": "Hablando",
+      "correct_answer": "se entiende la gente.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 40,
+      "text": "Amor con amor",
+      "correct_answer": "se paga.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 41,
+      "text": "¿A dónde vas Vicente?",
+      "correct_answer": "A donde va the gente.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 42,
+      "text": "Si miras mucho atrás",
+      "correct_answer": "a ninguna parte llegarás.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 43,
+      "text": "No hay mal",
+      "correct_answer": "que por bien no venga.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 44,
+      "text": "De ninguno has de decir",
+      "correct_answer": "lo que de ti mismo no quieras oír.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 45,
+      "text": "Dime con quien andas",
+      "correct_answer": "y te diré quien eres.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 46,
+      "text": "A grandes males",
+      "correct_answer": "grandes remedios.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 47,
+      "text": "Hoy por ti",
+      "correct_answer": "mañana por mí.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 48,
+      "text": "Gato con guantes",
+      "correct_answer": "no caza ratones.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 49,
+      "text": "Dime de qué presumes",
+      "correct_answer": "y te diré de qué careces.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 50,
+      "text": "El dinero llama al ladrón",
+      "correct_answer": "como el queso al ratón.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 51,
+      "text": "Más se consigue lamiendo",
+      "correct_answer": "que mordiendo.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 52,
+      "text": "Cuando las barbas de tu vecino veas pelar",
+      "correct_answer": "pon las tuyas a remojar.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 53,
+      "text": "El amor",
+      "correct_answer": "es ciego.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 54,
+      "text": "Quien se fue a Sevilla",
+      "correct_answer": "perdió su silla.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 55,
+      "text": "No es oro",
+      "correct_answer": "todo lo que reluce.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 56,
+      "text": "El ojo del amo",
+      "correct_answer": "engorda al caballo.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 57,
+      "text": "Más hace el que quiere",
+      "correct_answer": "que el que puede.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 58,
+      "text": "La avaricia",
+      "correct_answer": "rompe el saco.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 59,
+      "text": "¿Dónde tiene mi niño lo feo",
+      "correct_answer": "que no lo veo?",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 60,
+      "text": "El espejo y la buena amistad",
+      "correct_answer": "siempre dicen la verdad.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 61,
+      "text": "Agua pasada",
+      "correct_answer": "no mueve molino.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 62,
+      "text": "Bromas pesadas",
+      "correct_answer": "nunca sean dadas.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 63,
+      "text": "Caridad y amor",
+      "correct_answer": "sin tambor",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 64,
+      "text": "De buena madre",
+      "correct_answer": "buen hijo.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 65,
+      "text": "Mañana",
+      "correct_answer": "será otro día.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 66,
+      "text": "Agua que huela",
+      "correct_answer": "no la bebas.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 67,
+      "text": "Dos no riñen",
+      "correct_answer": "si uno no quiere.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 68,
+      "text": "A palabras necias",
+      "correct_answer": "oídos sordos.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 69,
+      "text": "De querer ganar mucho trabajando poco",
+      "correct_answer": "vienen todos los males.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 70,
+      "text": "A río revuelto",
+      "correct_answer": "ganancia de pescadores.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 71,
+      "text": "Afortunado en el juego",
+      "correct_answer": "desafortunado en amores.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 72,
+      "text": "Bromitas",
+      "correct_answer": "poquitas.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 73,
+      "text": "Una buena capa",
+      "correct_answer": "todo lo tapa.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 74,
+      "text": "Preguntando",
+      "correct_answer": "se llega a Roma.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 75,
+      "text": "Ni sábado sin sol",
+      "correct_answer": "ni mocita sin amor.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 76,
+      "text": "A la cama no te irás",
+      "correct_answer": "sin saber una cosa más.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 77,
+      "text": "Quien mucho abarca",
+      "correct_answer": "poco aprieta.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 78,
+      "text": "Casa con dos puertas",
+      "correct_answer": "difícil es de guardar.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 79,
+      "text": "¿De qué te sirven tus bienes",
+      "correct_answer": "si salud no tienes.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 80,
+      "text": "Una manzana al día",
+      "correct_answer": "de médico te ahorraría.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 81,
+      "text": "Para presumir",
+      "correct_answer": "hay que sufrir.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 82,
+      "text": "Oveja que bala",
+      "correct_answer": "bocado que pierde.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 83,
+      "text": "Desde chiquito",
+      "correct_answer": "se ha de criar el árbol derechito.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 84,
+      "text": "Poderoso caballero",
+      "correct_answer": "es Don Dinero.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 85,
+      "text": "Febrero loco",
+      "correct_answer": "y abril no poco.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 86,
+      "text": "Nadie",
+      "correct_answer": "es perfecto.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 87,
+      "text": "Ni firmes carta que no leas",
+      "correct_answer": "ni bebas agua que no veas.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 88,
+      "text": "Mucho ruido",
+      "correct_answer": "y pocas nueces.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 89,
+      "text": "Acostarse temprano y levantarse temprano",
+      "correct_answer": "hacen al hombre sano.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 90,
+      "text": "Perro ladrador",
+      "correct_answer": "poco mordedor.",
+      "series_type": "SERIE_1"
+    },
+    {
+      "id": 91,
+      "text": "Al bueno buscarás",
+      "correct_answer": "y del malo te apartarás.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 92,
+      "text": "Ojos que no ven",
+      "correct_answer": "corazón que no siente.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 93,
+      "text": "Cada abeja vive en su colmena",
+      "correct_answer": "y no se mete en la ajena.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 94,
+      "text": "Quien bien te quiere",
+      "correct_answer": "te hará llorar.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 95,
+      "text": "Quien siembra vientos",
+      "correct_answer": "cosecha tempestades.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 96,
+      "text": "En boca cerrada",
+      "correct_answer": "no entran moscas.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 97,
+      "text": "Más vale pájaro en mano",
+      "correct_answer": "que ciento volando.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 98,
+      "text": "El tiempo vuela",
+      "correct_answer": "que se las pelas.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 99,
+      "text": "Antes se alcanza al mentiroso",
+      "correct_answer": "que al cojo.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 100,
+      "text": "No hay mejor lotería",
+      "correct_answer": "que el trabajo y una buena economía.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 101,
+      "text": "A las diez en la cama estés;",
+      "correct_answer": "si puede ser antes, que no sea después.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 102,
+      "text": "Cuerpo en la cama",
+      "correct_answer": "si no duerme, reposa.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 103,
+      "text": "De buen caldo",
+      "correct_answer": "buenas sopas.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 104,
+      "text": "Haz y deja hacer",
+      "correct_answer": "en paz.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 105,
+      "text": "El que viene no llega",
+      "correct_answer": "y el que espera, desespera.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 106,
+      "text": "Antes de que tomes casa en que morar",
+      "correct_answer": "mira la vecindad.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 107,
+      "text": "Cuando promete la persona honrada",
+      "correct_answer": "queda obligada.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 108,
+      "text": "Rectificar",
+      "correct_answer": "es de sabios.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 109,
+      "text": "En boca cerrada",
+      "correct_answer": "no entran moscas.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 110,
+      "text": "La mentira busca el rincón",
+      "correct_answer": "la verdad, la luz del sol.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 111,
+      "text": "Al buen segador",
+      "correct_answer": "nunca se le olvida la hoz.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 112,
+      "text": "El que la sigue",
+      "correct_answer": "la consigue.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 113,
+      "text": "De tal palo",
+      "correct_answer": "tal astilla.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 114,
+      "text": "El sordo de moda",
+      "correct_answer": "no oye más que lo que le acomoda.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 115,
+      "text": "Juntos por el mundo van",
+      "correct_answer": "el bien y el mal.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 116,
+      "text": "Al buen trabajador",
+      "correct_answer": "todo le vale.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 117,
+      "text": "No hay mal",
+      "correct_answer": "que cien años dure.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 118,
+      "text": "Tanto va el cántaro a la fuente",
+      "correct_answer": "que al final se rompe.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 119,
+      "text": "El sueño es media vida",
+      "correct_answer": "y la otra media, la comida.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 120,
+      "text": "Juego y bebida",
+      "correct_answer": "casa perdida.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 121,
+      "text": "A quien tiene malas pulgas",
+      "correct_answer": "no le vayas con burla.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 122,
+      "text": "Deja la cama al ser el día",
+      "correct_answer": "y vivirás con alegría.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 123,
+      "text": "El oro hace poderosos",
+      "correct_answer": "pero no dichosos.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 124,
+      "text": "Unos por otros",
+      "correct_answer": "la casa sin barrer.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 125,
+      "text": "Hombre bien vestido",
+      "correct_answer": "en todas partes bien recibido.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 126,
+      "text": "La avaricia",
+      "correct_answer": "rompe el saco.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 127,
+      "text": "No sabes lo que tienes",
+      "correct_answer": "hasta que lo pierdes.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 128,
+      "text": "El pobre da lo poco que tiene;",
+      "correct_answer": "el rico, todo para sí lo quiere.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 129,
+      "text": "Hablando, perderás;",
+      "correct_answer": "oyendo, ganarás.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 130,
+      "text": "Alegrías y pesares",
+      "correct_answer": "vendrán sin que los buscares.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 131,
+      "text": "Ir contra la corriente",
+      "correct_answer": "casi nunca es conveniente.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 132,
+      "text": "Quien siembra vientos",
+      "correct_answer": "cosecha tempestades.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 133,
+      "text": "Más sabe el diablo por viejo",
+      "correct_answer": "que por diablo.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 134,
+      "text": "Más vale solo",
+      "correct_answer": "que mal acompañado.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 135,
+      "text": "La buena lectura",
+      "correct_answer": "distrae, enseña y cura.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 136,
+      "text": "Después de la leche",
+      "correct_answer": "agua eches.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 137,
+      "text": "A mal tiempo",
+      "correct_answer": "buena cara.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 138,
+      "text": "Diez hijos de un vientre",
+      "correct_answer": "y cada uno es diferente.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 139,
+      "text": "Marzo ventoso y abril lluvioso",
+      "correct_answer": "sacan a mayo florido y hermoso.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 140,
+      "text": "La escasez",
+      "correct_answer": "levanta el precio.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 141,
+      "text": "Más vale maña",
+      "correct_answer": "que fuerza.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 142,
+      "text": "Amar es tiempo perdido",
+      "correct_answer": "si no se es correspondido.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 143,
+      "text": "Diez libros buenos",
+      "correct_answer": "diez excelentes amigos.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 144,
+      "text": "Hoy por ti",
+      "correct_answer": "mañana por mí.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 145,
+      "text": "El oficio",
+      "correct_answer": "quita el vicio.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 146,
+      "text": "A quien espera",
+      "correct_answer": "su bien le llega.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 147,
+      "text": "De lo bueno",
+      "correct_answer": "el mundo debería estar lleno.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 148,
+      "text": "Dificililla es de hallar",
+      "correct_answer": "una aguja en un pajar.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 149,
+      "text": "Hablando",
+      "correct_answer": "se entiende la gente.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 150,
+      "text": "No hay mal",
+      "correct_answer": "que por bien no venga.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 151,
+      "text": "Jóvenes y viejos",
+      "correct_answer": "todos necesitamos consejos.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 152,
+      "text": "Amor, con amor",
+      "correct_answer": "se cura.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 153,
+      "text": "Vísteme despacio",
+      "correct_answer": "que tengo prisa.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 154,
+      "text": "Haciendo y deshaciendo",
+      "correct_answer": "se va aprendiendo.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 155,
+      "text": "Palos con gusto",
+      "correct_answer": "no duelen.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 156,
+      "text": "Hijo mimado",
+      "correct_answer": "mal educado.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 157,
+      "text": "Amor y dinero",
+      "correct_answer": "nunca fueron compañeros.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 158,
+      "text": "El rico, cuanto más tiene",
+      "correct_answer": "más quiere.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 159,
+      "text": "Hasta lo bueno cansa",
+      "correct_answer": "si es en mucha abundancia.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 160,
+      "text": "Más vale poco",
+      "correct_answer": "que nada.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 161,
+      "text": "Dinero cambiado",
+      "correct_answer": "dinero gastado.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 162,
+      "text": "De lo que te han dado",
+      "correct_answer": "da algo al necesitado.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 163,
+      "text": "Dinero, ¿a dónde vas?",
+      "correct_answer": "A donde hay más.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 164,
+      "text": "Ande yo caliente",
+      "correct_answer": "ríase la gente.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 165,
+      "text": "Uno que madrugó una moneda se encontró",
+      "correct_answer": "pero más madrugó quien la perdió.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 166,
+      "text": "Al mejor nadador",
+      "correct_answer": "se lo lleva el río.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 167,
+      "text": "De los ojos nacen",
+      "correct_answer": "los antojos.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 168,
+      "text": "El roce",
+      "correct_answer": "hace el cariño.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 169,
+      "text": "Dios hizo el mundo para todos",
+      "correct_answer": "pero lo hurtaron unos pocos.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 170,
+      "text": "Más vale prevenir",
+      "correct_answer": "que curar.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 171,
+      "text": "Al niño, corrígele con cariño",
+      "correct_answer": "con blando aliño",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 172,
+      "text": "El sabio sabe que no sabe;",
+      "correct_answer": "el necio cree que todo lo sabe.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 173,
+      "text": "No por mucho madrugar",
+      "correct_answer": "amanece más temprano.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 174,
+      "text": "Lo barato",
+      "correct_answer": "sale caro.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 175,
+      "text": "Lágrimas de heredero",
+      "correct_answer": "nunca llegarán al suelo.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 176,
+      "text": "Horno por Navidad",
+      "correct_answer": "no tiene descanso.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 177,
+      "text": "Haz buena labor",
+      "correct_answer": "y confía en la bondad de Dios.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 178,
+      "text": "Antes de decir a otro: “cojo es”",
+      "correct_answer": "mírate tú los pies.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 179,
+      "text": "Donde el gusto falta",
+      "correct_answer": "nada vale el oro y la plata.",
+      "series_type": "SERIE_2"
+    },
+    {
+      "id": 180,
+      "text": "Da gracias a Dios cien veces",
+      "correct_answer": "que te dio para que dieses.",
+      "series_type": "SERIE_2"
+    }
+  ],
+  "options": [
+    {
+      "id": 1,
+      "proverb_id": 1,
+      "option_text": "y no mires a quien."
+    },
+    {
+      "id": 2,
+      "proverb_id": 1,
+      "option_text": "y no mires atrás."
+    },
+    {
+      "id": 3,
+      "proverb_id": 1,
+      "option_text": "y busca tu recompensa."
+    },
+    {
+      "id": 4,
+      "proverb_id": 2,
+      "option_text": "año de bienes."
+    },
+    {
+      "id": 5,
+      "proverb_id": 2,
+      "option_text": "año de males."
+    },
+    {
+      "id": 6,
+      "proverb_id": 2,
+      "option_text": "año de escasez."
+    },
+    {
+      "id": 7,
+      "proverb_id": 3,
+      "option_text": "y harás un montón."
+    },
+    {
+      "id": 8,
+      "proverb_id": 3,
+      "option_text": "y llenarás el granero."
+    },
+    {
+      "id": 9,
+      "proverb_id": 3,
+      "option_text": "y verás el resultado."
+    },
+    {
+      "id": 10,
+      "proverb_id": 4,
+      "option_text": "y de la tierra el cordero."
+    },
+    {
+      "id": 11,
+      "proverb_id": 4,
+      "option_text": "y de la huerta el melón."
+    },
+    {
+      "id": 12,
+      "proverb_id": 4,
+      "option_text": "y del monte el jabalí."
+    },
+    {
+      "id": 13,
+      "proverb_id": 5,
+      "option_text": "consúltalo con la almohada."
+    },
+    {
+      "id": 14,
+      "proverb_id": 5,
+      "option_text": "piénsalo dos veces."
+    },
+    {
+      "id": 15,
+      "proverb_id": 5,
+      "option_text": "busca un buen consejo."
+    },
+    {
+      "id": 16,
+      "proverb_id": 6,
+      "option_text": "no le mires el diente."
+    },
+    {
+      "id": 17,
+      "proverb_id": 6,
+      "option_text": "no le mires el pelo."
+    },
+    {
+      "id": 18,
+      "proverb_id": 6,
+      "option_text": "agradece el presente."
+    },
+    {
+      "id": 19,
+      "proverb_id": 7,
+      "option_text": "todas las puertas abren."
+    },
+    {
+      "id": 20,
+      "proverb_id": 7,
+      "option_text": "muchas puertas cierran."
+    },
+    {
+      "id": 21,
+      "proverb_id": 7,
+      "option_text": "poco valen sin dinero."
+    },
+    {
+      "id": 22,
+      "proverb_id": 8,
+      "option_text": "a gusto de todos."
+    },
+    {
+      "id": 23,
+      "proverb_id": 8,
+      "option_text": "como a uno le gusta."
+    },
+    {
+      "id": 24,
+      "proverb_id": 8,
+      "option_text": "sin que truene."
+    },
+    {
+      "id": 25,
+      "proverb_id": 9,
+      "option_text": "se ve su joroba."
+    },
+    {
+      "id": 26,
+      "proverb_id": 9,
+      "option_text": "conoce su defecto."
+    },
+    {
+      "id": 27,
+      "proverb_id": 9,
+      "option_text": "admite su error."
+    },
+    {
+      "id": 28,
+      "proverb_id": 10,
+      "option_text": "el vino en vinagre."
+    },
+    {
+      "id": 29,
+      "proverb_id": 10,
+      "option_text": "el agua en hielo."
+    },
+    {
+      "id": 30,
+      "proverb_id": 10,
+      "option_text": "el oro en ceniza."
+    },
+    {
+      "id": 31,
+      "proverb_id": 11,
+      "option_text": "buenas son tortas."
+    },
+    {
+      "id": 32,
+      "proverb_id": 11,
+      "option_text": "buenas son migas."
+    },
+    {
+      "id": 33,
+      "proverb_id": 11,
+      "option_text": "bueno es comer poco."
+    },
+    {
+      "id": 34,
+      "proverb_id": 12,
+      "option_text": "dos veces bueno."
+    },
+    {
+      "id": 35,
+      "proverb_id": 12,
+      "option_text": "más vale tarde."
+    },
+    {
+      "id": 36,
+      "proverb_id": 12,
+      "option_text": "poco dura en casa."
+    },
+    {
+      "id": 37,
+      "proverb_id": 13,
+      "option_text": "y cada cosa en su sitio."
+    },
+    {
+      "id": 38,
+      "proverb_id": 13,
+      "option_text": "y nada fuera de lugar."
+    },
+    {
+      "id": 39,
+      "proverb_id": 13,
+      "option_text": "para cada persona."
+    },
+    {
+      "id": 40,
+      "proverb_id": 14,
+      "option_text": "tienes una verdad."
+    },
+    {
+      "id": 41,
+      "proverb_id": 14,
+      "option_text": "hay una mentira."
+    },
+    {
+      "id": 42,
+      "proverb_id": 14,
+      "option_text": "se esconde un secreto."
+    },
+    {
+      "id": 43,
+      "proverb_id": 15,
+      "option_text": "para que no se espante."
+    },
+    {
+      "id": 44,
+      "proverb_id": 15,
+      "option_text": "para que guíe el camino."
+    },
+    {
+      "id": 45,
+      "proverb_id": 15,
+      "option_text": "para que cargue con todo."
+    },
+    {
+      "id": 46,
+      "proverb_id": 16,
+      "option_text": "pocas palabras bastan."
+    },
+    {
+      "id": 47,
+      "proverb_id": 16,
+      "option_text": "muchas explicaciones sobran."
+    },
+    {
+      "id": 48,
+      "proverb_id": 16,
+      "option_text": "buen consejo le espera."
+    },
+    {
+      "id": 49,
+      "proverb_id": 17,
+      "option_text": "es de sabios."
+    },
+    {
+      "id": 50,
+      "proverb_id": 17,
+      "option_text": "es de necios."
+    },
+    {
+      "id": 51,
+      "proverb_id": 17,
+      "option_text": "es de valientes."
+    },
+    {
+      "id": 52,
+      "proverb_id": 18,
+      "option_text": "tiene su librillo."
+    },
+    {
+      "id": 53,
+      "proverb_id": 18,
+      "option_text": "tiene su maña."
+    },
+    {
+      "id": 54,
+      "proverb_id": 18,
+      "option_text": "busca su camino."
+    },
+    {
+      "id": 55,
+      "proverb_id": 19,
+      "option_text": "que nunca."
+    },
+    {
+      "id": 56,
+      "proverb_id": 19,
+      "option_text": "que mal hecho."
+    },
+    {
+      "id": 57,
+      "proverb_id": 19,
+      "option_text": "si hay buena gana."
+    },
+    {
+      "id": 58,
+      "proverb_id": 20,
+      "option_text": "pecho."
+    },
+    {
+      "id": 59,
+      "proverb_id": 20,
+      "option_text": "calma y paciencia."
+    },
+    {
+      "id": 60,
+      "proverb_id": 20,
+      "option_text": "remedio."
+    },
+    {
+      "id": 61,
+      "proverb_id": 21,
+      "option_text": "le gusta su nidillo."
+    },
+    {
+      "id": 62,
+      "proverb_id": 21,
+      "option_text": "su rama y su brillo."
+    },
+    {
+      "id": 63,
+      "proverb_id": 21,
+      "option_text": "su cantar sencillo."
+    },
+    {
+      "id": 64,
+      "proverb_id": 22,
+      "option_text": "se va lejos."
+    },
+    {
+      "id": 65,
+      "proverb_id": 22,
+      "option_text": "se llega antes."
+    },
+    {
+      "id": 66,
+      "proverb_id": 22,
+      "option_text": "se cruza el world."
+    },
+    {
+      "id": 67,
+      "proverb_id": 23,
+      "option_text": "que el que no quiere oír."
+    },
+    {
+      "id": 68,
+      "proverb_id": 23,
+      "option_text": "que el que duerme."
+    },
+    {
+      "id": 69,
+      "proverb_id": 23,
+      "option_text": "que el que habla solo."
+    },
+    {
+      "id": 70,
+      "proverb_id": 24,
+      "option_text": "corazón que no siente."
+    },
+    {
+      "id": 71,
+      "proverb_id": 24,
+      "option_text": "mente que no recuerda."
+    },
+    {
+      "id": 72,
+      "proverb_id": 24,
+      "option_text": "alma que no sufre."
+    },
+    {
+      "id": 73,
+      "proverb_id": 25,
+      "option_text": "que la enfermedad."
+    },
+    {
+      "id": 74,
+      "proverb_id": 25,
+      "option_text": "que el propio mal."
+    },
+    {
+      "id": 75,
+      "proverb_id": 25,
+      "option_text": "que el dolor."
+    },
+    {
+      "id": 76,
+      "proverb_id": 26,
+      "option_text": "quien a los suyos se parece."
+    },
+    {
+      "id": 77,
+      "proverb_id": 26,
+      "option_text": "quien bien vive."
+    },
+    {
+      "id": 78,
+      "proverb_id": 26,
+      "option_text": "quien ayuda al prójimo."
+    },
+    {
+      "id": 79,
+      "proverb_id": 27,
+      "option_text": "amanece más temprano."
+    },
+    {
+      "id": 80,
+      "proverb_id": 27,
+      "option_text": "se trabaja mejor."
+    },
+    {
+      "id": 81,
+      "proverb_id": 27,
+      "option_text": "se gana más dinero."
+    },
+    {
+      "id": 82,
+      "proverb_id": 28,
+      "option_text": "vale por dos."
+    },
+    {
+      "id": 83,
+      "proverb_id": 28,
+      "option_text": "teme a la tormenta."
+    },
+    {
+      "id": 84,
+      "proverb_id": 28,
+      "option_text": "nunca sufre pérdidas."
+    },
+    {
+      "id": 85,
+      "proverb_id": 29,
+      "option_text": "déjala correr."
+    },
+    {
+      "id": 86,
+      "proverb_id": 29,
+      "option_text": "no la ensucies."
+    },
+    {
+      "id": 87,
+      "proverb_id": 29,
+      "option_text": "guárdala en un tonel."
+    },
+    {
+      "id": 88,
+      "proverb_id": 30,
+      "option_text": "mueve montañas."
+    },
+    {
+      "id": 89,
+      "proverb_id": 30,
+      "option_text": "todo lo alcanza."
+    },
+    {
+      "id": 90,
+      "proverb_id": 30,
+      "option_text": "abre los cielos."
+    },
+    {
+      "id": 91,
+      "proverb_id": 31,
+      "option_text": "si la dicha es buena."
+    },
+    {
+      "id": 92,
+      "proverb_id": 31,
+      "option_text": "para empezar de nuevo."
+    },
+    {
+      "id": 93,
+      "proverb_id": 31,
+      "option_text": "si hay buena voluntad."
+    },
+    {
+      "id": 94,
+      "proverb_id": 32,
+      "option_text": "¿qué esperáis?"
+    },
+    {
+      "id": 95,
+      "proverb_id": 32,
+      "option_text": "¿qué recibís?"
+    },
+    {
+      "id": 96,
+      "proverb_id": 32,
+      "option_text": "¿qué guardáis?"
+    },
+    {
+      "id": 97,
+      "proverb_id": 33,
+      "option_text": "que aguante su vela."
+    },
+    {
+      "id": 98,
+      "proverb_id": 33,
+      "option_text": "que soporte su peso."
+    },
+    {
+      "id": 99,
+      "proverb_id": 33,
+      "option_text": "que cargue su cruz."
+    },
+    {
+      "id": 100,
+      "proverb_id": 34,
+      "option_text": "casa perdida."
+    },
+    {
+      "id": 101,
+      "proverb_id": 34,
+      "option_text": "ruina garantizada."
+    },
+    {
+      "id": 102,
+      "proverb_id": 34,
+      "option_text": "vida arruinada."
+    },
+    {
+      "id": 103,
+      "proverb_id": 35,
+      "option_text": "no ocupa lugar."
+    },
+    {
+      "id": 104,
+      "proverb_id": 35,
+      "option_text": "pesa en la mente."
+    },
+    {
+      "id": 105,
+      "proverb_id": 35,
+      "option_text": "cuesta mucho dinero."
+    },
+    {
+      "id": 106,
+      "proverb_id": 36,
+      "option_text": "despacito debes andar."
+    },
+    {
+      "id": 107,
+      "proverb_id": 36,
+      "option_text": "corre sin parar."
+    },
+    {
+      "id": 108,
+      "proverb_id": 36,
+      "option_text": "mira bien el camino."
+    },
+    {
+      "id": 109,
+      "proverb_id": 37,
+      "option_text": "temida es en todas partes."
+    },
+    {
+      "id": 110,
+      "proverb_id": 37,
+      "option_text": "sola se queda."
+    },
+    {
+      "id": 111,
+      "proverb_id": 37,
+      "option_text": "busca enemigos."
+    },
+    {
+      "id": 112,
+      "proverb_id": 38,
+      "option_text": "y Dios en la de todos."
+    },
+    {
+      "id": 113,
+      "proverb_id": 38,
+      "option_text": "y cada cual con lo suyo."
+    },
+    {
+      "id": 114,
+      "proverb_id": 38,
+      "option_text": "y paz para el mundo."
+    },
+    {
+      "id": 115,
+      "proverb_id": 39,
+      "option_text": "se entiende la gente."
+    },
+    {
+      "id": 116,
+      "proverb_id": 39,
+      "option_text": "se arreglan las cosas."
+    },
+    {
+      "id": 117,
+      "proverb_id": 39,
+      "option_text": "se evitan problemas."
+    },
+    {
+      "id": 118,
+      "proverb_id": 40,
+      "option_text": "se paga."
+    },
+    {
+      "id": 119,
+      "proverb_id": 40,
+      "option_text": "se cultiva."
+    },
+    {
+      "id": 120,
+      "proverb_id": 40,
+      "option_text": "se alimenta."
+    },
+    {
+      "id": 121,
+      "proverb_id": 41,
+      "option_text": "A donde va la gente."
+    },
+    {
+      "id": 122,
+      "proverb_id": 41,
+      "option_text": "A buscar la fuente."
+    },
+    {
+      "id": 123,
+      "proverb_id": 41,
+      "option_text": "A comprar caliente."
+    },
+    {
+      "id": 124,
+      "proverb_id": 42,
+      "option_text": "a ninguna parte llegarás."
+    },
+    {
+      "id": 125,
+      "proverb_id": 42,
+      "option_text": "el camino perderás."
+    },
+    {
+      "id": 126,
+      "proverb_id": 42,
+      "option_text": "tropiezas y caerás."
+    },
+    {
+      "id": 127,
+      "proverb_id": 43,
+      "option_text": "que por bien no venga."
+    },
+    {
+      "id": 128,
+      "proverb_id": 43,
+      "option_text": "que dure cien años."
+    },
+    {
+      "id": 129,
+      "proverb_id": 43,
+      "option_text": "sin solución."
+    },
+    {
+      "id": 130,
+      "proverb_id": 44,
+      "option_text": "lo que de ti mismo no quieras oír."
+    },
+    {
+      "id": 131,
+      "proverb_id": 44,
+      "option_text": "lo que no puedas probar."
+    },
+    {
+      "id": 132,
+      "proverb_id": 44,
+      "option_text": "lo que pueda doler."
+    },
+    {
+      "id": 133,
+      "proverb_id": 45,
+      "option_text": "y te diré quien eres."
+    },
+    {
+      "id": 134,
+      "proverb_id": 45,
+      "option_text": "y te diré qué piensas."
+    },
+    {
+      "id": 135,
+      "proverb_id": 45,
+      "option_text": "y sabré tus mañas."
+    },
+    {
+      "id": 136,
+      "proverb_id": 46,
+      "option_text": "grandes remedios."
+    },
+    {
+      "id": 137,
+      "proverb_id": 46,
+      "option_text": "fuertes decisiones."
+    },
+    {
+      "id": 138,
+      "proverb_id": 46,
+      "option_text": "valientes soluciones."
+    },
+    {
+      "id": 139,
+      "proverb_id": 47,
+      "option_text": "mañana por mí."
+    },
+    {
+      "id": 140,
+      "proverb_id": 47,
+      "option_text": "y siempre por todos."
+    },
+    {
+      "id": 141,
+      "proverb_id": 47,
+      "option_text": "y Dios por delante."
+    },
+    {
+      "id": 142,
+      "proverb_id": 48,
+      "option_text": "no caza ratones."
+    },
+    {
+      "id": 143,
+      "proverb_id": 48,
+      "option_text": "no atrapa nada."
+    },
+    {
+      "id": 144,
+      "proverb_id": 48,
+      "option_text": "pierde su paciencia."
+    },
+    {
+      "id": 145,
+      "proverb_id": 49,
+      "option_text": "y te diré de qué careces."
+    },
+    {
+      "id": 146,
+      "proverb_id": 49,
+      "option_text": "y te diré lo que vales."
+    },
+    {
+      "id": 147,
+      "proverb_id": 49,
+      "option_text": "y sabré tu verdad."
+    },
+    {
+      "id": 148,
+      "proverb_id": 50,
+      "option_text": "como el queso al ratón."
+    },
+    {
+      "id": 149,
+      "proverb_id": 50,
+      "option_text": "como el fuego al carbón."
+    },
+    {
+      "id": 150,
+      "proverb_id": 50,
+      "option_text": "como la flor al abejón."
+    },
+    {
+      "id": 151,
+      "proverb_id": 51,
+      "option_text": "que mordiendo."
+    },
+    {
+      "id": 152,
+      "proverb_id": 51,
+      "option_text": "que pidiendo."
+    },
+    {
+      "id": 153,
+      "proverb_id": 51,
+      "option_text": "que gritando."
+    },
+    {
+      "id": 154,
+      "proverb_id": 52,
+      "option_text": "pon las tuyas a remojar."
+    },
+    {
+      "id": 155,
+      "proverb_id": 52,
+      "option_text": "échate a temblar."
+    },
+    {
+      "id": 156,
+      "proverb_id": 52,
+      "option_text": "sal a ayudar."
+    },
+    {
+      "id": 157,
+      "proverb_id": 53,
+      "option_text": "es ciego."
+    },
+    {
+      "id": 158,
+      "proverb_id": 53,
+      "option_text": "todo lo puede."
+    },
+    {
+      "id": 159,
+      "proverb_id": 53,
+      "option_text": "no tiene fin."
+    },
+    {
+      "id": 160,
+      "proverb_id": 54,
+      "option_text": "perdió su silla."
+    },
+    {
+      "id": 161,
+      "proverb_id": 54,
+      "option_text": "perdió su lugar."
+    },
+    {
+      "id": 162,
+      "proverb_id": 54,
+      "option_text": "no vuelve más."
+    },
+    {
+      "id": 163,
+      "proverb_id": 55,
+      "option_text": "todo lo que reluce."
+    },
+    {
+      "id": 164,
+      "proverb_id": 55,
+      "option_text": "lo que brilla en el sol."
+    },
+    {
+      "id": 165,
+      "proverb_id": 55,
+      "option_text": "lo que tiene valor."
+    },
+    {
+      "id": 166,
+      "proverb_id": 56,
+      "option_text": "engorda al caballo."
+    },
+    {
+      "id": 167,
+      "proverb_id": 56,
+      "option_text": "cuida el ganado."
+    },
+    {
+      "id": 168,
+      "proverb_id": 56,
+      "option_text": "protege la hacienda."
+    },
+    {
+      "id": 169,
+      "proverb_id": 57,
+      "option_text": "que el que puede."
+    },
+    {
+      "id": 170,
+      "proverb_id": 57,
+      "option_text": "que el que sabe."
+    },
+    {
+      "id": 171,
+      "proverb_id": 57,
+      "option_text": "que el que tiene."
+    },
+    {
+      "id": 172,
+      "proverb_id": 58,
+      "option_text": "rompe el saco."
+    },
+    {
+      "id": 173,
+      "proverb_id": 58,
+      "option_text": "aprieta el puño."
+    },
+    {
+      "id": 174,
+      "proverb_id": 58,
+      "option_text": "pierde el juicio."
+    },
+    {
+      "id": 175,
+      "proverb_id": 59,
+      "option_text": "que no lo veo?"
+    },
+    {
+      "id": 176,
+      "proverb_id": 59,
+      "option_text": "que está tan hermoso?"
+    },
+    {
+      "id": 177,
+      "proverb_id": 59,
+      "option_text": "si es un primor?"
+    },
+    {
+      "id": 178,
+      "proverb_id": 60,
+      "option_text": "siempre dicen la verdad."
+    },
+    {
+      "id": 179,
+      "proverb_id": 60,
+      "option_text": "nunca mienten jamás."
+    },
+    {
+      "id": 180,
+      "proverb_id": 60,
+      "option_text": "reflejan el alma."
+    },
+    {
+      "id": 181,
+      "proverb_id": 61,
+      "option_text": "no mueve molino."
+    },
+    {
+      "id": 182,
+      "proverb_id": 61,
+      "option_text": "no apaga la sed."
+    },
+    {
+      "id": 183,
+      "proverb_id": 61,
+      "option_text": "no llena el río."
+    },
+    {
+      "id": 184,
+      "proverb_id": 62,
+      "option_text": "nunca sean dadas."
+    },
+    {
+      "id": 185,
+      "proverb_id": 62,
+      "option_text": "deben evitarse."
+    },
+    {
+      "id": 186,
+      "proverb_id": 62,
+      "option_text": "traen malos ratos."
+    },
+    {
+      "id": 187,
+      "proverb_id": 63,
+      "option_text": "sin tambor"
+    },
+    {
+      "id": 188,
+      "proverb_id": 63,
+      "option_text": "con gran valor"
+    },
+    {
+      "id": 189,
+      "proverb_id": 63,
+      "option_text": "en silencio mejor"
+    },
+    {
+      "id": 190,
+      "proverb_id": 64,
+      "option_text": "buen hijo."
+    },
+    {
+      "id": 191,
+      "proverb_id": 64,
+      "option_text": "noble destino."
+    },
+    {
+      "id": 192,
+      "proverb_id": 64,
+      "option_text": "santo camino."
+    },
+    {
+      "id": 193,
+      "proverb_id": 65,
+      "option_text": "será otro día."
+    },
+    {
+      "id": 194,
+      "proverb_id": 65,
+      "option_text": "habrá más suerte."
+    },
+    {
+      "id": 195,
+      "proverb_id": 65,
+      "option_text": "brillará el sol."
+    },
+    {
+      "id": 196,
+      "proverb_id": 66,
+      "option_text": "no la bebas."
+    },
+    {
+      "id": 197,
+      "proverb_id": 66,
+      "option_text": "no la toques."
+    },
+    {
+      "id": 198,
+      "proverb_id": 66,
+      "option_text": "apártala de ti."
+    },
+    {
+      "id": 199,
+      "proverb_id": 67,
+      "option_text": "si uno no quiere."
+    },
+    {
+      "id": 200,
+      "proverb_id": 67,
+      "option_text": "si hay concordia."
+    },
+    {
+      "id": 201,
+      "proverb_id": 67,
+      "option_text": "si hay buen trato."
+    },
+    {
+      "id": 202,
+      "proverb_id": 68,
+      "option_text": "oídos sordos."
+    },
+    {
+      "id": 203,
+      "proverb_id": 68,
+      "option_text": "mala respuesta."
+    },
+    {
+      "id": 204,
+      "proverb_id": 68,
+      "option_text": "ningún caso."
+    },
+    {
+      "id": 205,
+      "proverb_id": 69,
+      "option_text": "vienen todos los males."
+    },
+    {
+      "id": 206,
+      "proverb_id": 69,
+      "option_text": "surgen las ruinas."
+    },
+    {
+      "id": 207,
+      "proverb_id": 69,
+      "option_text": "crecen las deudas."
+    },
+    {
+      "id": 208,
+      "proverb_id": 70,
+      "option_text": "ganancia de pescadores."
+    },
+    {
+      "id": 209,
+      "proverb_id": 70,
+      "option_text": "alegría de listillos."
+    },
+    {
+      "id": 210,
+      "proverb_id": 70,
+      "option_text": "buena pesca."
+    },
+    {
+      "id": 211,
+      "proverb_id": 71,
+      "option_text": "desafortunado en amores."
+    },
+    {
+      "id": 212,
+      "proverb_id": 71,
+      "option_text": "afortunado en dinero."
+    },
+    {
+      "id": 213,
+      "proverb_id": 71,
+      "option_text": "desafortunado en la vida."
+    },
+    {
+      "id": 214,
+      "proverb_id": 72,
+      "option_text": "poquitas."
+    },
+    {
+      "id": 215,
+      "proverb_id": 72,
+      "option_text": "cortitas."
+    },
+    {
+      "id": 216,
+      "proverb_id": 72,
+      "option_text": "ninguna."
+    },
+    {
+      "id": 217,
+      "proverb_id": 73,
+      "option_text": "todo lo tapa."
+    },
+    {
+      "id": 218,
+      "proverb_id": 73,
+      "option_text": "abriga bastante."
+    },
+    {
+      "id": 219,
+      "proverb_id": 73,
+      "option_text": "esconde las penas."
+    },
+    {
+      "id": 220,
+      "proverb_id": 74,
+      "option_text": "se llega a Roma."
+    },
+    {
+      "id": 221,
+      "proverb_id": 74,
+      "option_text": "se aprende el camino."
+    },
+    {
+      "id": 222,
+      "proverb_id": 74,
+      "option_text": "no se equivoca uno."
+    },
+    {
+      "id": 223,
+      "proverb_id": 75,
+      "option_text": "ni mocita sin amor."
+    },
+    {
+      "id": 224,
+      "proverb_id": 75,
+      "option_text": "ni campo sin pastor."
+    },
+    {
+      "id": 225,
+      "proverb_id": 75,
+      "option_text": "ni día sin dolor."
+    },
+    {
+      "id": 226,
+      "proverb_id": 76,
+      "option_text": "sin saber una cosa más."
+    },
+    {
+      "id": 227,
+      "proverb_id": 76,
+      "option_text": "sin cenar un poco más."
+    },
+    {
+      "id": 228,
+      "proverb_id": 76,
+      "option_text": "sin rezar un poco más."
+    },
+    {
+      "id": 229,
+      "proverb_id": 77,
+      "option_text": "poco aprieta."
+    },
+    {
+      "id": 230,
+      "proverb_id": 77,
+      "option_text": "nada consigue."
+    },
+    {
+      "id": 231,
+      "proverb_id": 77,
+      "option_text": "pierde el control."
+    },
+    {
+      "id": 232,
+      "proverb_id": 78,
+      "option_text": "difícil es de guardar."
+    },
+    {
+      "id": 233,
+      "proverb_id": 78,
+      "option_text": "nunca está en paz."
+    },
+    {
+      "id": 234,
+      "proverb_id": 78,
+      "option_text": "tiene mucha ventilación."
+    },
+    {
+      "id": 235,
+      "proverb_id": 79,
+      "option_text": "si salud no tienes."
+    },
+    {
+      "id": 236,
+      "proverb_id": 79,
+      "option_text": "si no compartes."
+    },
+    {
+      "id": 237,
+      "proverb_id": 79,
+      "option_text": "si la vida es corta."
+    },
+    {
+      "id": 238,
+      "proverb_id": 80,
+      "option_text": "de médico te ahorraría."
+    },
+    {
+      "id": 239,
+      "proverb_id": 80,
+      "option_text": "salud te daría."
+    },
+    {
+      "id": 240,
+      "proverb_id": 80,
+      "option_text": "vida larga te daría."
+    },
+    {
+      "id": 241,
+      "proverb_id": 81,
+      "option_text": "hay que sufrir."
+    },
+    {
+      "id": 242,
+      "proverb_id": 81,
+      "option_text": "hay que trabajar."
+    },
+    {
+      "id": 243,
+      "proverb_id": 81,
+      "option_text": "hay que gastar."
+    },
+    {
+      "id": 244,
+      "proverb_id": 82,
+      "option_text": "bocado que pierde."
+    },
+    {
+      "id": 245,
+      "proverb_id": 82,
+      "option_text": "rebaño que extravía."
+    },
+    {
+      "id": 246,
+      "proverb_id": 82,
+      "option_text": "lana que regala."
+    },
+    {
+      "id": 247,
+      "proverb_id": 83,
+      "option_text": "se ha de criar el árbol derechito."
+    },
+    {
+      "id": 248,
+      "proverb_id": 83,
+      "option_text": "se aprende la lección."
+    },
+    {
+      "id": 249,
+      "proverb_id": 83,
+      "option_text": "se forma el carácter."
+    },
+    {
+      "id": 250,
+      "proverb_id": 84,
+      "option_text": "es Don Dinero."
+    },
+    {
+      "id": 251,
+      "proverb_id": 84,
+      "option_text": "es el trabajo."
+    },
+    {
+      "id": 252,
+      "proverb_id": 84,
+      "option_text": "es el estudio."
+    },
+    {
+      "id": 253,
+      "proverb_id": 85,
+      "option_text": "y abril no poco."
+    },
+    {
+      "id": 254,
+      "proverb_id": 85,
+      "option_text": "y marzo ventoso."
+    },
+    {
+      "id": 255,
+      "proverb_id": 85,
+      "option_text": "y mayo florido."
+    },
+    {
+      "id": 256,
+      "proverb_id": 86,
+      "option_text": "es perfecto."
+    },
+    {
+      "id": 257,
+      "proverb_id": 86,
+      "option_text": "sabe lo que tiene."
+    },
+    {
+      "id": 258,
+      "proverb_id": 86,
+      "option_text": "nace sabiendo."
+    },
+    {
+      "id": 259,
+      "proverb_id": 87,
+      "option_text": "ni bebas agua que no veas."
+    },
+    {
+      "id": 260,
+      "proverb_id": 87,
+      "option_text": "ni aceptes lo que no veas."
+    },
+    {
+      "id": 261,
+      "proverb_id": 87,
+      "option_text": "ni digas lo que no creas."
+    },
+    {
+      "id": 262,
+      "proverb_id": 88,
+      "option_text": "y pocas nueces."
+    },
+    {
+      "id": 263,
+      "proverb_id": 88,
+      "option_text": "y pocas palabras."
+    },
+    {
+      "id": 264,
+      "proverb_id": 88,
+      "option_text": "y poca sustancia."
+    },
+    {
+      "id": 265,
+      "proverb_id": 89,
+      "option_text": "hacen al hombre sano."
+    },
+    {
+      "id": 266,
+      "proverb_id": 89,
+      "option_text": "dan salud y oro en mano."
+    },
+    {
+      "id": 267,
+      "proverb_id": 89,
+      "option_text": "traen paz al ser humano."
+    },
+    {
+      "id": 268,
+      "proverb_id": 90,
+      "option_text": "poco mordedor."
+    },
+    {
+      "id": 269,
+      "proverb_id": 90,
+      "option_text": "mal cazador."
+    },
+    {
+      "id": 270,
+      "proverb_id": 90,
+      "option_text": "poca fuerza."
+    },
+    {
+      "id": 271,
+      "proverb_id": 91,
+      "option_text": "y del malo te apartarás."
+    },
+    {
+      "id": 272,
+      "proverb_id": 91,
+      "option_text": "y con él te quedarás."
+    },
+    {
+      "id": 273,
+      "proverb_id": 91,
+      "option_text": "y nunca le fallarás."
+    },
+    {
+      "id": 274,
+      "proverb_id": 92,
+      "option_text": "corazón que no siente."
+    },
+    {
+      "id": 275,
+      "proverb_id": 92,
+      "option_text": "mente que no recuerda."
+    },
+    {
+      "id": 276,
+      "proverb_id": 92,
+      "option_text": "vida que no duele."
+    },
+    {
+      "id": 277,
+      "proverb_id": 93,
+      "option_text": "y no se mete en la ajena."
+    },
+    {
+      "id": 278,
+      "proverb_id": 93,
+      "option_text": "y busca su propia pena."
+    },
+    {
+      "id": 279,
+      "proverb_id": 93,
+      "option_text": "y trabaja sin cadena."
+    },
+    {
+      "id": 280,
+      "proverb_id": 94,
+      "option_text": "te hará llorar."
+    },
+    {
+      "id": 281,
+      "proverb_id": 94,
+      "option_text": "te dará su pan."
+    },
+    {
+      "id": 282,
+      "proverb_id": 94,
+      "option_text": "te enseñará a cantar."
+    },
+    {
+      "id": 283,
+      "proverb_id": 95,
+      "option_text": "cosecha tempestades."
+    },
+    {
+      "id": 284,
+      "proverb_id": 95,
+      "option_text": "recoge tormentas."
+    },
+    {
+      "id": 285,
+      "proverb_id": 95,
+      "option_text": "multiplica sus males."
+    },
+    {
+      "id": 286,
+      "proverb_id": 96,
+      "option_text": "no entran moscas."
+    },
+    {
+      "id": 287,
+      "proverb_id": 96,
+      "option_text": "hay paz sincera."
+    },
+    {
+      "id": 288,
+      "proverb_id": 96,
+      "option_text": "no hay mentiras."
+    },
+    {
+      "id": 289,
+      "proverb_id": 97,
+      "option_text": "que ciento volando."
+    },
+    {
+      "id": 290,
+      "proverb_id": 97,
+      "option_text": "que ver pasar el año."
+    },
+    {
+      "id": 291,
+      "proverb_id": 97,
+      "option_text": "que un tesoro lejano."
+    },
+    {
+      "id": 292,
+      "proverb_id": 98,
+      "option_text": "que se las pelas."
+    },
+    {
+      "id": 293,
+      "proverb_id": 98,
+      "option_text": "sin mirar atrás."
+    },
+    {
+      "id": 294,
+      "proverb_id": 98,
+      "option_text": "como pluma en el mar."
+    },
+    {
+      "id": 295,
+      "proverb_id": 99,
+      "option_text": "que al cojo."
+    },
+    {
+      "id": 296,
+      "proverb_id": 99,
+      "option_text": "que al corredor."
+    },
+    {
+      "id": 297,
+      "proverb_id": 99,
+      "option_text": "que al despistado."
+    },
+    {
+      "id": 298,
+      "proverb_id": 100,
+      "option_text": "que el trabajo y una buena economía."
+    },
+    {
+      "id": 299,
+      "proverb_id": 100,
+      "option_text": "que nacer con buena guía."
+    },
+    {
+      "id": 300,
+      "proverb_id": 100,
+      "option_text": "que esperar la suerte mía."
+    },
+    {
+      "id": 301,
+      "proverb_id": 101,
+      "option_text": "si puede ser antes, que no sea después."
+    },
+    {
+      "id": 302,
+      "proverb_id": 101,
+      "option_text": "si no quieres tener estrés."
+    },
+    {
+      "id": 303,
+      "proverb_id": 101,
+      "option_text": "para descansar y reponerte bien."
+    },
+    {
+      "id": 304,
+      "proverb_id": 102,
+      "option_text": "si no duerme, reposa."
+    },
+    {
+      "id": 305,
+      "proverb_id": 102,
+      "option_text": "si no descansa, desmaya."
+    },
+    {
+      "id": 306,
+      "proverb_id": 102,
+      "option_text": "si no sueña, se aburre."
+    },
+    {
+      "id": 307,
+      "proverb_id": 103,
+      "option_text": "buenas sopas."
+    },
+    {
+      "id": 308,
+      "proverb_id": 103,
+      "option_text": "buena salud."
+    },
+    {
+      "id": 309,
+      "proverb_id": 103,
+      "option_text": "buena compañía."
+    },
+    {
+      "id": 310,
+      "proverb_id": 104,
+      "option_text": "en paz."
+    },
+    {
+      "id": 311,
+      "proverb_id": 104,
+      "option_text": "con cuidado."
+    },
+    {
+      "id": 312,
+      "proverb_id": 104,
+      "option_text": "con sabiduría."
+    },
+    {
+      "id": 313,
+      "proverb_id": 105,
+      "option_text": "y el que espera, desespera."
+    },
+    {
+      "id": 314,
+      "proverb_id": 105,
+      "option_text": "y el que sale se tropieza."
+    },
+    {
+      "id": 315,
+      "proverb_id": 105,
+      "option_text": "y el que mira se marea."
+    },
+    {
+      "id": 316,
+      "proverb_id": 106,
+      "option_text": "mira la vecindad."
+    },
+    {
+      "id": 317,
+      "proverb_id": 106,
+      "option_text": "paga la mitad."
+    },
+    {
+      "id": 318,
+      "proverb_id": 106,
+      "option_text": "piensa en descansar."
+    },
+    {
+      "id": 319,
+      "proverb_id": 107,
+      "option_text": "queda obligada."
+    },
+    {
+      "id": 320,
+      "proverb_id": 107,
+      "option_text": "cumple ilusionada."
+    },
+    {
+      "id": 321,
+      "proverb_id": 107,
+      "option_text": "deja la duda apartada."
+    },
+    {
+      "id": 322,
+      "proverb_id": 108,
+      "option_text": "es de sabios."
+    },
+    {
+      "id": 323,
+      "proverb_id": 108,
+      "option_text": "es de necios."
+    },
+    {
+      "id": 324,
+      "proverb_id": 108,
+      "option_text": "es de cobardes."
+    },
+    {
+      "id": 325,
+      "proverb_id": 109,
+      "option_text": "no entran moscas."
+    },
+    {
+      "id": 326,
+      "proverb_id": 109,
+      "option_text": "se guardan secretos."
+    },
+    {
+      "id": 327,
+      "proverb_id": 109,
+      "option_text": "no hay falsos respetos."
+    },
+    {
+      "id": 328,
+      "proverb_id": 110,
+      "option_text": "la verdad, la luz del sol."
+    },
+    {
+      "id": 329,
+      "proverb_id": 110,
+      "option_text": "el engaño y el dolor."
+    },
+    {
+      "id": 330,
+      "proverb_id": 110,
+      "option_text": "la sombra de la traición."
+    },
+    {
+      "id": 331,
+      "proverb_id": 111,
+      "option_text": "nunca se le olvida la hoz."
+    },
+    {
+      "id": 332,
+      "proverb_id": 111,
+      "option_text": "nunca le falta labor."
+    },
+    {
+      "id": 333,
+      "proverb_id": 111,
+      "option_text": "siempre le sobra calor."
+    },
+    {
+      "id": 334,
+      "proverb_id": 112,
+      "option_text": "la consigue."
+    },
+    {
+      "id": 335,
+      "proverb_id": 112,
+      "option_text": "la disfruta."
+    },
+    {
+      "id": 336,
+      "proverb_id": 112,
+      "option_text": "la termina."
+    },
+    {
+      "id": 337,
+      "proverb_id": 113,
+      "option_text": "tal astilla."
+    },
+    {
+      "id": 338,
+      "proverb_id": 113,
+      "option_text": "tal madera."
+    },
+    {
+      "id": 339,
+      "proverb_id": 113,
+      "option_text": "tal rama entera."
+    },
+    {
+      "id": 340,
+      "proverb_id": 114,
+      "option_text": "no oye más que lo que le acomoda."
+    },
+    {
+      "id": 341,
+      "proverb_id": 114,
+      "option_text": "escucha la peor nota."
+    },
+    {
+      "id": 342,
+      "proverb_id": 114,
+      "option_text": "siempre grita y alborota."
+    },
+    {
+      "id": 343,
+      "proverb_id": 115,
+      "option_text": "el bien y el mal."
+    },
+    {
+      "id": 344,
+      "proverb_id": 115,
+      "option_text": "la dicha y el pecar."
+    },
+    {
+      "id": 345,
+      "proverb_id": 115,
+      "option_text": "el llanto y el cantar."
+    },
+    {
+      "id": 346,
+      "proverb_id": 116,
+      "option_text": "todo le vale."
+    },
+    {
+      "id": 347,
+      "proverb_id": 116,
+      "option_text": "nada le sale."
+    },
+    {
+      "id": 348,
+      "proverb_id": 116,
+      "option_text": "siempre le sale."
+    },
+    {
+      "id": 349,
+      "proverb_id": 117,
+      "option_text": "que cien años dure."
+    },
+    {
+      "id": 350,
+      "proverb_id": 117,
+      "option_text": "que no se cure."
+    },
+    {
+      "id": 351,
+      "proverb_id": 117,
+      "option_text": "que el tiempo no cure."
+    },
+    {
+      "id": 352,
+      "proverb_id": 118,
+      "option_text": "que al final se rompe."
+    },
+    {
+      "id": 353,
+      "proverb_id": 118,
+      "option_text": "que se desborda."
+    },
+    {
+      "id": 354,
+      "proverb_id": 118,
+      "option_text": "que el agua se agota."
+    },
+    {
+      "id": 355,
+      "proverb_id": 119,
+      "option_text": "y la otra media, la comida."
+    },
+    {
+      "id": 356,
+      "proverb_id": 119,
+      "option_text": "y la otra, la bebida."
+    },
+    {
+      "id": 357,
+      "proverb_id": 119,
+      "option_text": "y el resto, la guarida."
+    },
+    {
+      "id": 358,
+      "proverb_id": 120,
+      "option_text": "casa perdida."
+    },
+    {
+      "id": 359,
+      "proverb_id": 120,
+      "option_text": "vida prohibida."
+    },
+    {
+      "id": 360,
+      "proverb_id": 120,
+      "option_text": "alma empobrecida."
+    },
+    {
+      "id": 361,
+      "proverb_id": 121,
+      "option_text": "no le vayas con burla."
+    },
+    {
+      "id": 362,
+      "proverb_id": 121,
+      "option_text": "no le busques la ruina."
+    },
+    {
+      "id": 363,
+      "proverb_id": 121,
+      "option_text": "no le ofrezcas harina."
+    },
+    {
+      "id": 364,
+      "proverb_id": 122,
+      "option_text": "y vivirás con alegría."
+    },
+    {
+      "id": 365,
+      "proverb_id": 122,
+      "option_text": "y tendrás buena saludía."
+    },
+    {
+      "id": 366,
+      "proverb_id": 122,
+      "option_text": "y verás la luz fría."
+    },
+    {
+      "id": 367,
+      "proverb_id": 123,
+      "option_text": "pero no dichosos."
+    },
+    {
+      "id": 368,
+      "proverb_id": 123,
+      "option_text": "ni generosos."
+    },
+    {
+      "id": 369,
+      "proverb_id": 123,
+      "option_text": "ni cautelosos."
+    },
+    {
+      "id": 370,
+      "proverb_id": 124,
+      "option_text": "la casa sin barrer."
+    },
+    {
+      "id": 371,
+      "proverb_id": 124,
+      "option_text": "el campo sin sembrar."
+    },
+    {
+      "id": 372,
+      "proverb_id": 124,
+      "option_text": "el mundo sin mover."
+    },
+    {
+      "id": 373,
+      "proverb_id": 125,
+      "option_text": "en todas partes bien recibido."
+    },
+    {
+      "id": 374,
+      "proverb_id": 125,
+      "option_text": "tiene el camino prohibido."
+    },
+    {
+      "id": 375,
+      "proverb_id": 125,
+      "option_text": "sale siempre prevenido."
+    },
+    {
+      "id": 376,
+      "proverb_id": 126,
+      "option_text": "rompe el saco."
+    },
+    {
+      "id": 377,
+      "proverb_id": 126,
+      "option_text": "cierra el paso."
+    },
+    {
+      "id": 378,
+      "proverb_id": 126,
+      "option_text": "nubla el espacio."
+    },
+    {
+      "id": 379,
+      "proverb_id": 127,
+      "option_text": "hasta que lo pierdes."
+    },
+    {
+      "id": 380,
+      "proverb_id": 127,
+      "option_text": "hasta que lo vendes."
+    },
+    {
+      "id": 381,
+      "proverb_id": 127,
+      "option_text": "hasta que lo ofreces."
+    },
+    {
+      "id": 382,
+      "proverb_id": 128,
+      "option_text": "el rico, todo para sí lo quiere."
+    },
+    {
+      "id": 383,
+      "proverb_id": 128,
+      "option_text": "el avaro su fortuna esconde."
+    },
+    {
+      "id": 384,
+      "proverb_id": 128,
+      "option_text": "el sabio de nadie responde."
+    },
+    {
+      "id": 385,
+      "proverb_id": 129,
+      "option_text": "oyendo, ganarás."
+    },
+    {
+      "id": 386,
+      "proverb_id": 129,
+      "option_text": "callando, vivirás."
+    },
+    {
+      "id": 387,
+      "proverb_id": 129,
+      "option_text": "pensando, sabrás."
+    },
+    {
+      "id": 388,
+      "proverb_id": 130,
+      "option_text": "vendrán sin que los buscares."
+    },
+    {
+      "id": 389,
+      "proverb_id": 130,
+      "option_text": "crecerán por los lagares."
+    },
+    {
+      "id": 390,
+      "proverb_id": 130,
+      "option_text": "traerán malos pesares."
+    },
+    {
+      "id": 391,
+      "proverb_id": 131,
+      "option_text": "casi nunca es conveniente."
+    },
+    {
+      "id": 392,
+      "proverb_id": 131,
+      "option_text": "es de necio permanente."
+    },
+    {
+      "id": 393,
+      "proverb_id": 131,
+      "option_text": "es un viaje inútil y ausente."
+    },
+    {
+      "id": 394,
+      "proverb_id": 132,
+      "option_text": "cosecha tempestades."
+    },
+    {
+      "id": 395,
+      "proverb_id": 132,
+      "option_text": "recoge soledades."
+    },
+    {
+      "id": 396,
+      "proverb_id": 132,
+      "option_text": "siembra vanidades."
+    },
+    {
+      "id": 397,
+      "proverb_id": 133,
+      "option_text": "que por diablo."
+    },
+    {
+      "id": 398,
+      "proverb_id": 133,
+      "option_text": "que por sabio."
+    },
+    {
+      "id": 399,
+      "proverb_id": 133,
+      "option_text": "que por necio."
+    },
+    {
+      "id": 400,
+      "proverb_id": 134,
+      "option_text": "que mal acompañado."
+    },
+    {
+      "id": 401,
+      "proverb_id": 134,
+      "option_text": "que triste y cansado."
+    },
+    {
+      "id": 402,
+      "proverb_id": 134,
+      "option_text": "que arriesgado y atado."
+    },
+    {
+      "id": 403,
+      "proverb_id": 135,
+      "option_text": "distrae, enseña y cura."
+    },
+    {
+      "id": 404,
+      "proverb_id": 135,
+      "option_text": "es una hermosa locura."
+    },
+    {
+      "id": 405,
+      "proverb_id": 135,
+      "option_text": "dura lo que la cordura."
+    },
+    {
+      "id": 406,
+      "proverb_id": 136,
+      "option_text": "agua eches."
+    },
+    {
+      "id": 407,
+      "proverb_id": 136,
+      "option_text": "no corras mucho."
+    },
+    {
+      "id": 408,
+      "proverb_id": 136,
+      "option_text": "come un poco de sucho."
+    },
+    {
+      "id": 409,
+      "proverb_id": 137,
+      "option_text": "buena cara."
+    },
+    {
+      "id": 410,
+      "proverb_id": 137,
+      "option_text": "firmeza rara."
+    },
+    {
+      "id": 411,
+      "proverb_id": 137,
+      "option_text": "paciencia clara."
+    },
+    {
+      "id": 412,
+      "proverb_id": 138,
+      "option_text": "y cada uno es diferente."
+    },
+    {
+      "id": 413,
+      "proverb_id": 138,
+      "option_text": "y ninguno es complaciente."
+    },
+    {
+      "id": 414,
+      "proverb_id": 138,
+      "option_text": "y cada cual es prudente."
+    },
+    {
+      "id": 415,
+      "proverb_id": 139,
+      "option_text": "sacan a mayo florido y hermoso."
+    },
+    {
+      "id": 416,
+      "proverb_id": 139,
+      "option_text": "traen el frío riguroso."
+    },
+    {
+      "id": 417,
+      "proverb_id": 139,
+      "option_text": "visten el campo verdoso."
+    },
+    {
+      "id": 418,
+      "proverb_id": 140,
+      "option_text": "levanta el precio."
+    },
+    {
+      "id": 419,
+      "proverb_id": 140,
+      "option_text": "provoca el desprecio."
+    },
+    {
+      "id": 420,
+      "proverb_id": 140,
+      "option_text": "apaga el anhelo."
+    },
+    {
+      "id": 421,
+      "proverb_id": 141,
+      "option_text": "que fuerza."
+    },
+    {
+      "id": 422,
+      "proverb_id": 141,
+      "option_text": "que paciencia."
+    },
+    {
+      "id": 423,
+      "proverb_id": 141,
+      "option_text": "que prudencia."
+    },
+    {
+      "id": 424,
+      "proverb_id": 142,
+      "option_text": "si no se es correspondido."
+    },
+    {
+      "id": 425,
+      "proverb_id": 142,
+      "option_text": "si el corazón es dolido."
+    },
+    {
+      "id": 426,
+      "proverb_id": 142,
+      "option_text": "si el alma no ha sentido."
+    },
+    {
+      "id": 427,
+      "proverb_id": 143,
+      "option_text": "diez excelentes amigos."
+    },
+    {
+      "id": 428,
+      "proverb_id": 143,
+      "option_text": "diez fieles testigos."
+    },
+    {
+      "id": 429,
+      "proverb_id": 143,
+      "option_text": "diez sabios abrigos."
+    },
+    {
+      "id": 430,
+      "proverb_id": 144,
+      "option_text": "mañana por mí."
+    },
+    {
+      "id": 431,
+      "proverb_id": 144,
+      "option_text": "y siempre por ti."
+    },
+    {
+      "id": 432,
+      "proverb_id": 144,
+      "option_text": "y nadie por mí."
+    },
+    {
+      "id": 433,
+      "proverb_id": 145,
+      "option_text": "quita el vicio."
+    },
+    {
+      "id": 434,
+      "proverb_id": 145,
+      "option_text": "trae beneficio."
+    },
+    {
+      "id": 435,
+      "proverb_id": 145,
+      "option_text": "da gran juicio."
+    },
+    {
+      "id": 436,
+      "proverb_id": 146,
+      "option_text": "su bien le llega."
+    },
+    {
+      "id": 437,
+      "proverb_id": 146,
+      "option_text": "su suerte ruega."
+    },
+    {
+      "id": 438,
+      "proverb_id": 146,
+      "option_text": "su meta entrega."
+    },
+    {
+      "id": 439,
+      "proverb_id": 147,
+      "option_text": "el mundo debería estar lleno."
+    },
+    {
+      "id": 440,
+      "proverb_id": 147,
+      "option_text": "el campo está sereno."
+    },
+    {
+      "id": 441,
+      "proverb_id": 147,
+      "option_text": "el corazón es bueno."
+    },
+    {
+      "id": 442,
+      "proverb_id": 148,
+      "option_text": "una aguja en un pajar."
+    },
+    {
+      "id": 443,
+      "proverb_id": 148,
+      "option_text": "una perla en el mar."
+    },
+    {
+      "id": 444,
+      "proverb_id": 148,
+      "option_text": "una verdad sin dudar."
+    },
+    {
+      "id": 445,
+      "proverb_id": 149,
+      "option_text": "se entiende la gente."
+    },
+    {
+      "id": 446,
+      "proverb_id": 149,
+      "option_text": "se alegra el ambiente."
+    },
+    {
+      "id": 447,
+      "proverb_id": 149,
+      "option_text": "se aclara la mente."
+    },
+    {
+      "id": 448,
+      "proverb_id": 150,
+      "option_text": "que por bien no venga."
+    },
+    {
+      "id": 449,
+      "proverb_id": 150,
+      "option_text": "que el tiempo mantenga."
+    },
+    {
+      "id": 450,
+      "proverb_id": 150,
+      "option_text": "que la dicha detenga."
+    },
+    {
+      "id": 451,
+      "proverb_id": 151,
+      "option_text": "todos necesitamos consejos."
+    },
+    {
+      "id": 452,
+      "proverb_id": 151,
+      "option_text": "buscamos buenos reflejos."
+    },
+    {
+      "id": 453,
+      "proverb_id": 151,
+      "option_text": "miramos viejos espejos."
+    },
+    {
+      "id": 454,
+      "proverb_id": 152,
+      "option_text": "se cura."
+    },
+    {
+      "id": 455,
+      "proverb_id": 152,
+      "option_text": "se alimenta."
+    },
+    {
+      "id": 456,
+      "proverb_id": 152,
+      "option_text": "se dura."
+    },
+    {
+      "id": 457,
+      "proverb_id": 153,
+      "option_text": "que tengo prisa."
+    },
+    {
+      "id": 458,
+      "proverb_id": 153,
+      "option_text": "que el tiempo avisa."
+    },
+    {
+      "id": 459,
+      "proverb_id": 153,
+      "option_text": "que me da risa."
+    },
+    {
+      "id": 460,
+      "proverb_id": 154,
+      "option_text": "se va aprendiendo."
+    },
+    {
+      "id": 461,
+      "proverb_id": 154,
+      "option_text": "se va perdiendo."
+    },
+    {
+      "id": 462,
+      "proverb_id": 154,
+      "option_text": "se va corriendo."
+    },
+    {
+      "id": 463,
+      "proverb_id": 155,
+      "option_text": "no duelen."
+    },
+    {
+      "id": 464,
+      "proverb_id": 155,
+      "option_text": "no crujen."
+    },
+    {
+      "id": 465,
+      "proverb_id": 155,
+      "option_text": "no influyen."
+    },
+    {
+      "id": 466,
+      "proverb_id": 156,
+      "option_text": "mal educado."
+    },
+    {
+      "id": 467,
+      "proverb_id": 156,
+      "option_text": "desgraciado."
+    },
+    {
+      "id": 468,
+      "proverb_id": 156,
+      "option_text": "malcriado y osado."
+    },
+    {
+      "id": 469,
+      "proverb_id": 157,
+      "option_text": "nunca fueron compañeros."
+    },
+    {
+      "id": 470,
+      "proverb_id": 157,
+      "option_text": "viajan por senderos."
+    },
+    {
+      "id": 471,
+      "proverb_id": 157,
+      "option_text": "tienen malos fueros."
+    },
+    {
+      "id": 472,
+      "proverb_id": 158,
+      "option_text": "más quiere."
+    },
+    {
+      "id": 473,
+      "proverb_id": 158,
+      "option_text": "más pierde."
+    },
+    {
+      "id": 474,
+      "proverb_id": 158,
+      "option_text": "más se defiende."
+    },
+    {
+      "id": 475,
+      "proverb_id": 159,
+      "option_text": "si es en mucha abundancia."
+    },
+    {
+      "id": 476,
+      "proverb_id": 159,
+      "option_text": "si pierde la sustancia."
+    },
+    {
+      "id": 477,
+      "proverb_id": 159,
+      "option_text": "si falta la ganancia."
+    },
+    {
+      "id": 478,
+      "proverb_id": 160,
+      "option_text": "que nada."
+    },
+    {
+      "id": 479,
+      "proverb_id": 160,
+      "option_text": "que cosa robada."
+    },
+    {
+      "id": 480,
+      "proverb_id": 160,
+      "option_text": "que granada."
+    },
+    {
+      "id": 481,
+      "proverb_id": 161,
+      "option_text": "dinero gastado."
+    },
+    {
+      "id": 482,
+      "proverb_id": 161,
+      "option_text": "dinero robado."
+    },
+    {
+      "id": 483,
+      "proverb_id": 161,
+      "option_text": "dinero prestado."
+    },
+    {
+      "id": 484,
+      "proverb_id": 162,
+      "option_text": "da algo al necesitado."
+    },
+    {
+      "id": 485,
+      "proverb_id": 162,
+      "option_text": "guarda un recaudo."
+    },
+    {
+      "id": 486,
+      "proverb_id": 162,
+      "option_text": "no pidas de grado."
+    },
+    {
+      "id": 487,
+      "proverb_id": 163,
+      "option_text": "A donde hay más."
+    },
+    {
+      "id": 488,
+      "proverb_id": 163,
+      "option_text": "A no volver jamás."
+    },
+    {
+      "id": 489,
+      "proverb_id": 163,
+      "option_text": "A gastar de más."
+    },
+    {
+      "id": 490,
+      "proverb_id": 164,
+      "option_text": "ríase la gente."
+    },
+    {
+      "id": 491,
+      "proverb_id": 164,
+      "option_text": "y no sienta la corriente."
+    },
+    {
+      "id": 492,
+      "proverb_id": 164,
+      "option_text": "y descanse alegremente."
+    },
+    {
+      "id": 493,
+      "proverb_id": 165,
+      "option_text": "pero más madrugó quien la perdió."
+    },
+    {
+      "id": 494,
+      "proverb_id": 165,
+      "option_text": "y el dueño se la quitó."
+    },
+    {
+      "id": 495,
+      "proverb_id": 165,
+      "option_text": "y el pobre se la gastó."
+    },
+    {
+      "id": 496,
+      "proverb_id": 166,
+      "option_text": "se lo lleva el río."
+    },
+    {
+      "id": 497,
+      "proverb_id": 166,
+      "option_text": "le da mucho frío."
+    },
+    {
+      "id": 498,
+      "proverb_id": 166,
+      "option_text": "le gana el gentío."
+    },
+    {
+      "id": 499,
+      "proverb_id": 167,
+      "option_text": "los antojos."
+    },
+    {
+      "id": 500,
+      "proverb_id": 167,
+      "option_text": "los enojos."
+    },
+    {
+      "id": 501,
+      "proverb_id": 167,
+      "option_text": "los despojos."
+    },
+    {
+      "id": 502,
+      "proverb_id": 168,
+      "option_text": "hace el cariño."
+    },
+    {
+      "id": 503,
+      "proverb_id": 168,
+      "option_text": "engaña al niño."
+    },
+    {
+      "id": 504,
+      "proverb_id": 168,
+      "option_text": "despierta el armiño."
+    },
+    {
+      "id": 505,
+      "proverb_id": 169,
+      "option_text": "pero lo hurtaron unos pocos."
+    },
+    {
+      "id": 506,
+      "proverb_id": 169,
+      "option_text": "y sufren los locos."
+    },
+    {
+      "id": 507,
+      "proverb_id": 169,
+      "option_text": "con diversos modos."
+    },
+    {
+      "id": 508,
+      "proverb_id": 170,
+      "option_text": "que curar."
+    },
+    {
+      "id": 509,
+      "proverb_id": 170,
+      "option_text": "que lamentar."
+    },
+    {
+      "id": 510,
+      "proverb_id": 170,
+      "option_text": "que esperar."
+    },
+    {
+      "id": 511,
+      "proverb_id": 171,
+      "option_text": "con blando aliño"
+    },
+    {
+      "id": 512,
+      "proverb_id": 171,
+      "option_text": "con buen armiño"
+    },
+    {
+      "id": 513,
+      "proverb_id": 171,
+      "option_text": "con dulce guiño"
+    },
+    {
+      "id": 514,
+      "proverb_id": 172,
+      "option_text": "el necio cree que todo lo sabe."
+    },
+    {
+      "id": 515,
+      "proverb_id": 172,
+      "option_text": "el ignorante a todos nos clave."
+    },
+    {
+      "id": 516,
+      "proverb_id": 172,
+      "option_text": "el cuerdo de nadie se alabe."
+    },
+    {
+      "id": 517,
+      "proverb_id": 173,
+      "option_text": "amanece más temprano."
+    },
+    {
+      "id": 518,
+      "proverb_id": 173,
+      "option_text": "se trabaja sano."
+    },
+    {
+      "id": 519,
+      "proverb_id": 173,
+      "option_text": "se gana más grano."
+    },
+    {
+      "id": 520,
+      "proverb_id": 174,
+      "option_text": "sale caro."
+    },
+    {
+      "id": 521,
+      "proverb_id": 174,
+      "option_text": "no es raro."
+    },
+    {
+      "id": 522,
+      "proverb_id": 174,
+      "option_text": "deja amparo."
+    },
+    {
+      "id": 523,
+      "proverb_id": 175,
+      "option_text": "nunca llegarán al suelo."
+    },
+    {
+      "id": 524,
+      "proverb_id": 175,
+      "option_text": "caerán con desvelo."
+    },
+    {
+      "id": 525,
+      "proverb_id": 175,
+      "option_text": "volarán al cielo."
+    },
+    {
+      "id": 526,
+      "proverb_id": 176,
+      "option_text": "no tiene descanso."
+    },
+    {
+      "id": 527,
+      "proverb_id": 176,
+      "option_text": "no apaga su brío."
+    },
+    {
+      "id": 528,
+      "proverb_id": 176,
+      "option_text": "trabaja con ansia."
+    },
+    {
+      "id": 529,
+      "proverb_id": 177,
+      "option_text": "y confía en la bondad de Dios."
+    },
+    {
+      "id": 530,
+      "proverb_id": 177,
+      "option_text": "y busca una buena voz."
+    },
+    {
+      "id": 531,
+      "proverb_id": 177,
+      "option_text": "y apaga tu propia tos."
+    },
+    {
+      "id": 532,
+      "proverb_id": 178,
+      "option_text": "mírate tú los pies."
+    },
+    {
+      "id": 533,
+      "proverb_id": 178,
+      "option_text": "mira lo que hacéis."
+    },
+    {
+      "id": 534,
+      "proverb_id": 178,
+      "option_text": "respeta a quien ves."
+    },
+    {
+      "id": 535,
+      "proverb_id": 179,
+      "option_text": "nada vale el oro y la plata."
+    },
+    {
+      "id": 536,
+      "proverb_id": 179,
+      "option_text": "la pobreza se desata."
+    },
+    {
+      "id": 537,
+      "proverb_id": 179,
+      "option_text": "la alegría se arrebata."
+    },
+    {
+      "id": 538,
+      "proverb_id": 180,
+      "option_text": "que te dio para que dieses."
+    },
+    {
+      "id": 539,
+      "proverb_id": 180,
+      "option_text": "que la vida nos sostienes."
+    },
+    {
+      "id": 540,
+      "proverb_id": 180,
+      "option_text": "que la dicha nos previenes."
+    }
+  ]
+}

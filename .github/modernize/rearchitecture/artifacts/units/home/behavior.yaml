@@ -1,0 +1,14 @@
+unit: home
+side_effects:
+  - source_loc: "frontend/src/app/features/home/home.component.ts:16"
+    effect: "Navigates the Angular router to one of /sabio, /riddles, or /bingo."
+    must_preserve: true
+branches: []
+error_paths: []
+concurrency:
+  model: event-loop
+  tx_boundary:
+    source_loc: "frontend/src/app/features/home/home.component.ts:16"
+    scope: "No persistence transaction."
+    isolation: "not applicable"
+    must_preserve: false

@@ -1,0 +1,7 @@
+unit: home
+commit: false
+candidate_splits:
+  - id: "frontend/src/app/features/home/home.component.ts:16"
+    drivers: [concern_split]
+    rationale: "The mode selector could be separated from route presentation, but no evidence requires a target split."
+    source_slice: {file: frontend/src/app/features/home/home.component.ts, lines: [16, 16]}

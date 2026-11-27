@@ -1,0 +1,47 @@
+user_intent:
+  raw_request: "Analyze and implement a browser-runnable Spanish proverb application that does not require the external Java backend."
+  inferred_acceptance:
+    - "Browser app runs without Spring Boot or PostgreSQL"
+    - "Preserve core proverb behavior and available data"
+    - "Keep the existing Angular frontend where practical"
+  cleanup_required: true
+strategy: minimal_runtime
+runtime_reachable:
+  - frontend/src/main.ts
+  - frontend/src/app/app.config.ts
+  - frontend/src/app/app.routes.ts
+  - frontend/src/app/layout/layout.component.ts
+  - frontend/src/app/features/
+  - frontend/src/app/core/services/
+  - frontend/src/app/core/models/
+must_rewrite:
+  - path: frontend/src/app/core/services/api.service.ts
+    reason: "Remove hard-coded Spring API base and HttpClient runtime dependency."
+  - path: frontend/src/app/core/services/game.service.ts
+    reason: "Replace external dice/challenge calls with browser-side equivalents."
+  - path: frontend/src/app/core/services/proverb.service.ts
+    reason: "Replace API-backed sampling and validation with local data operations."
+  - path: frontend/src/app/features/game/sabio-game.component.ts
+    reason: "Preserve board behavior while removing subscribed backend calls."
+  - path: frontend/src/app/features/riddles/riddles.component.ts
+    reason: "Preserve riddles while sourcing local data and validating locally."
+  - path: frontend/src/app/features/bingo/bingo-board.component.ts
+    reason: "Preserve bingo while sourcing local data and de-duplicating draws."
+copy_as_is:
+  - frontend/src/app/app.routes.ts
+  - frontend/src/app/layout/layout.component.ts
+  - frontend/src/app/layout/layout.component.html
+  - frontend/src/app/core/services/player.service.ts
+  - frontend/src/app/core/models/game-session.model.ts
+  - frontend/src/app/core/models/proverb.model.ts
+legacy_allowed_to_remain:
+  - backend/
+  - docker-compose.yml
+  - schema.sql
+  - mobile-wrapper/
+defer_cleanup:
+  - "Do not delete backend/PostgreSQL sources in this rewrite; cleanup is not necessary for browser runtime reachability."
+full_rewrite_reason: null
+implementation_rule: >
+  Implementation scope is must_rewrite plus copy_as_is needed to keep existing routes and shell behavior.
+  Source anchors and legacy backend files are evidence, not rewrite targets.

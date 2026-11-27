@@ -1,0 +1,7 @@
+unit: riddles
+commit: false
+candidate_splits:
+  - id: "frontend/src/app/features/riddles/riddles.component.ts:29"
+    drivers: [concern_split]
+    rationale: "Batch loading, answer validation, and progression are separable concerns, but the current component boundary is stable."
+    source_slice: {file: frontend/src/app/features/riddles/riddles.component.ts, lines: [29, 72]}

@@ -1,0 +1,106 @@
+units:
+  - name: home
+    trigger: page
+    trigger_detail: "/home"
+    source_anchors:
+      - path: frontend/src/app/features/home/home.component.ts
+        line: 16
+      - path: frontend/src/app/features/home/home.component.html
+        line: 15
+    exported_signature:
+      - method: "void HomeComponent.navigateToGame(mode: string)"
+        source_loc: "frontend/src/app/features/home/home.component.ts:16"
+        stability: must_preserve
+    dynamic_entrypoints: []
+    depends_on:
+      - unit: app-shell
+        via: "Angular Router navigation"
+    shared_refs: []
+
+  - name: sabio-board
+    trigger: page
+    trigger_detail: "/sabio"
+    source_anchors:
+      - path: frontend/src/app/features/game/sabio-game.component.ts
+        line: 141
+      - path: frontend/src/app/features/game/sabio-game.component.html
+        line: 1
+    exported_signature:
+      - method: "void SabioGameComponent.rollDice()"
+        source_loc: "frontend/src/app/features/game/sabio-game.component.ts:141"
+        stability: frozen
+    dynamic_entrypoints:
+      - target: "app-sabio-game"
+        mechanism: convention
+        source_loc: "frontend/src/app/features/game/sabio-game.component.ts:10"
+    depends_on:
+      - unit: app-shell
+        via: "PlayerService playerCount signal"
+    shared_refs:
+      - module: proverb-data
+        used_fields: [proverbText, options, correctAnswer]
+
+  - name: riddles
+    trigger: page
+    trigger_detail: "/riddles"
+    source_anchors:
+      - path: frontend/src/app/features/riddles/riddles.component.ts
+        line: 29
+      - path: frontend/src/app/features/riddles/riddles.component.html
+        line: 1
+    exported_signature:
+      - method: "void RiddlesComponent.submitAnswer()"
+        source_loc: "frontend/src/app/features/riddles/riddles.component.ts:50"
+        stability: must_preserve
+    dynamic_entrypoints:
+      - target: "app-riddles"
+        mechanism: convention
+        source_loc: "frontend/src/app/features/riddles/riddles.component.ts:10"
+    depends_on: []
+    shared_refs:
+      - module: proverb-data
+        used_fields: [id, proverbText, correctAnswer, seriesType]
+
+  - name: bingo
+    trigger: page
+    trigger_detail: "/bingo"
+    source_anchors:
+      - path: frontend/src/app/features/bingo/bingo-board.component.ts
+        line: 35
+      - path: frontend/src/app/features/bingo/bingo-board.component.html
+        line: 1
+    exported_signature:
+      - method: "void BingoBoardComponent.drawProverb()"
+        source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:68"
+        stability: must_preserve
+    dynamic_entrypoints:
+      - target: "app-bingo-board"
+        mechanism: convention
+        source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:10"
+    depends_on: []
+    shared_refs:
+      - module: proverb-data
+        used_fields: [id, proverbText, correctAnswer]
+
+  - name: app-shell
+    trigger: page
+    trigger_detail: "/ layout hosting all child routes"
+    source_anchors:
+      - path: frontend/src/app/layout/layout.component.ts
+        line: 12
+      - path: frontend/src/app/layout/layout.component.html
+        line: 1
+      - path: frontend/src/app/app.routes.ts
+        line: 8
+    exported_signature:
+      - method: "void LayoutComponent.onPlayerCountChange(Event)"
+        source_loc: "frontend/src/app/layout/layout.component.ts:14"
+        stability: must_preserve
+    dynamic_entrypoints:
+      - target: "app-layout"
+        mechanism: convention
+        source_loc: "frontend/src/app/layout/layout.component.ts:9"
+    depends_on:
+      - unit: sabio-board
+        via: "PlayerService playerCount"
+    shared_refs: []

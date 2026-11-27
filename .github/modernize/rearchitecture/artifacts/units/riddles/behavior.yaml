@@ -1,0 +1,30 @@
+unit: riddles
+side_effects:
+  - source_loc: "frontend/src/app/features/riddles/riddles.component.ts:50"
+    effect: "Validates trimmed text and adds 10 points for a correct answer."
+    must_preserve: true
+  - source_loc: "frontend/src/app/features/riddles/riddles.component.ts:72"
+    effect: "Advances to the next proverb or loads a new five-proverb batch."
+    must_preserve: true
+branches:
+  - source_loc: "frontend/src/app/features/riddles/riddles.component.ts:51"
+    condition: "Missing proverb id or blank answer"
+    behavior: "No validation request is sent."
+    must_preserve: true
+  - source_loc: "frontend/src/app/features/riddles/riddles.component.ts:58"
+    condition: "response.correct"
+    behavior: "Score increases by 10."
+    must_preserve: true
+error_paths:
+  - source_loc: "frontend/src/app/features/riddles/riddles.component.ts:64"
+    trigger: "Local/service validation error"
+    outcome: "Log error and retain the unanswered UI state."
+    contract: "No alternate HTTP status contract is required."
+    must_preserve: false
+concurrency:
+  model: event-loop
+  tx_boundary:
+    source_loc: "frontend/src/app/features/riddles/riddles.component.ts:50"
+    scope: "Client-side answer mutation and score increment."
+    isolation: "not applicable"
+    must_preserve: true

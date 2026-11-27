@@ -3,6 +3,21 @@
   <header class="app-header">
     <div class="header-content">
       <span class="app-title">El Sabio Refranero</span>
+
+      <!-- Selector de Jugadores -->
+      <div class="player-selector">
+        <label for="player-count">👥</label>
+        <select
+          id="player-count"
+          [value]="playerService.playerCount()"
+          (change)="onPlayerCountChange($event)"
+        >
+          <option [value]="1" [selected]="playerService.playerCount() === 1">1 Jugador</option>
+          <option [value]="2" [selected]="playerService.playerCount() === 2">2 Jugadores</option>
+          <option [value]="3" [selected]="playerService.playerCount() === 3">3 Jugadores</option>
+          <option [value]="4" [selected]="playerService.playerCount() === 4">4 Jugadores</option>
+        </select>
+      </div>
     </div>
   </header>
 

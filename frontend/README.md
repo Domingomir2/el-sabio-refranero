@@ -1,59 +1,52 @@
-# Frontend
+# El Sabio Refranero
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.5.
+Aplicación Angular autónoma para jugar en el navegador. Las partidas y los
+refranes se resuelven localmente: no hace falta iniciar ni desplegar el backend
+Java, una base de datos o un servicio externo.
 
-## Development server
+## Requisitos
 
-To start a local development server, run:
+- Node.js compatible con Angular 22
+- npm
 
-```bash
-ng serve
-```
+## Desarrollo local
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Desde esta carpeta (`frontend`):
 
 ```bash
-ng generate component component-name
+npm ci
+npm start
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Abre <http://localhost:4200/>. Angular CLI sirve la aplicación y aplica el
+fallback de rutas; no se necesita Docker ni `docker-compose`.
+
+## Producción y hosting estático
 
 ```bash
-ng generate --help
+npm ci
+npm run build
 ```
 
-## Building
+Los archivos listos para publicar quedan en `dist/frontend/browser/`. Publica
+esa carpeta en un hosting estático y configura el fallback de navegación de la
+SPA para que las rutas desconocidas, como `/sabio`, `/riddles` y `/bingo`,
+sirvan `index.html`.
 
-To build the project run:
+## Pruebas
 
 ```bash
-ng build
+npm test -- --watch=false
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Datos y modos de juego
 
-## Running unit tests
+`src/app/core/data/proverbs.seed.json` es la fixture del navegador extraída de
+la migración SQL `backend/src/main/resources/db/migration/V2__seed_proverbs.sql`.
+Contiene por separado las 180 filas de refranes y las 540 opciones originales.
+Se preservan los valores de origen, incluido el texto de respuesta de ID 41
+(`A donde va the gente.`) y sus tres opciones tal como están almacenadas.
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Los modos disponibles son el tablero del Sabio, Adivinanzas y Bingo. El dado,
+la selección aleatoria, la validación de respuestas y las partidas multijugador
+se ejecutan en el navegador.

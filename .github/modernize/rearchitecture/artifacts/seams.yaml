@@ -1,0 +1,30 @@
+seams:
+  - id: "frontend/src/app/core/services/api.service.ts:9"
+    description: "Cut the Angular client from the external Spring REST/PostgreSQL runtime."
+    source: declared
+    cut_between:
+      migrated_side: frontend
+      frozen_side: backend
+    protocol_shift: {from: rest-http, to: browser-local-observable}
+    frozen_side_rule: "The backend MUST NOT be refactored or relied on for browser-runtime completion; it may remain unchanged for deferred legacy cleanup."
+    bridge_points:
+      - at: "frontend/src/app/core/services/proverb.service.ts"
+        from_form: "ApiService HTTP GET/POST to /api/proverbs"
+        to_form: "RxJS Observable backed by in-browser proverb records"
+        mapping_rule: "Map local {id,text,correctAnswer,seriesType,options} records to existing Proverb and ValidationResponse response shapes; replace HTTP random calls with deterministic/local shuffle."
+        edge_cases:
+          - "Empty local data must not produce an empty riddles/bingo board."
+          - "Duplicate random draws must be retried by sampling locally or filtered by ID."
+        idempotency_retry: "Local reads are repeatable; no network retry or write idempotency key is required."
+        fallback: "Use a minimal built-in proverb fallback if fixture loading is unavailable."
+        must_preserve: true
+      - at: "frontend/src/app/core/services/game.service.ts"
+        from_form: "POST /api/game/roll-dice and GET /api/proverbs/random-challenge"
+        to_form: "Local random dice roll and local challenge selection"
+        mapping_rule: "Generate integer diceRoll 1–6, previousPosition=currentPosition, newPosition=previousPosition+diceRoll, message=evaluate the local special-square rules."
+        edge_cases:
+          - "newPosition > 47 keeps the active player at the prior position."
+          - "Special square and winner branches remain in the Sabio component."
+        idempotency_retry: "Roll and challenge operations are client-generated; no retry semantics."
+        fallback: "Use the existing 'Más vale pájaro en mano...' challenge fallback."
+        must_preserve: true

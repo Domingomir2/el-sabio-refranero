@@ -1,0 +1,15 @@
+unit: riddles
+bindings:
+  - type: route-declaration
+    name: "/riddles"
+    source_loc: "frontend/src/app/app.routes.ts:16"
+    target: "RiddlesComponent"
+    must_appear_in_target: true
+    notes: "Routed under the layout."
+  - type: di-registration
+    name: "ProverbService"
+    source_loc: "frontend/src/app/features/riddles/riddles.component.ts:21"
+    target: "ProverbService"
+    must_appear_in_target: true
+    notes: "Target service must provide local random batches and validation."
+runtime_config: []

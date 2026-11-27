@@ -1,0 +1,7 @@
+unit: app-shell
+commit: false
+candidate_splits:
+  - id: "frontend/src/app/layout/layout.component.ts:14"
+    drivers: [concern_split]
+    rationale: "Navigation and player selection are separate layout concerns, but no target split is committed."
+    source_slice: {file: frontend/src/app/layout/layout.component.ts, lines: [14, 25]}

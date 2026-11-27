@@ -1,0 +1,15 @@
+flows:
+  - name: player-count
+    medium: static
+    key: "PlayerService._playerCount"
+    writer:
+      unit: app-shell
+      source_loc: "frontend/src/app/core/services/player.service.ts:12"
+    reader:
+      unit: sabio-board
+      source_loc: "frontend/src/app/features/game/sabio-game.component.ts:59"
+    pairing: matched
+    must_preserve: true
+    must_confirm: null
+    verification_hint: "Select 1–4 players, then confirm the board reinitializes and displays matching token players."
+    notes: "The layout writes a signal and the board effect reinitializes state on count changes."

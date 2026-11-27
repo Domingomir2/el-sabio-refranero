@@ -1,0 +1,41 @@
+unit: bingo
+side_effects:
+  - source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:35"
+    effect: "Generates a 3x3 board from nine random local proverbs."
+    must_preserve: true
+  - source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:68"
+    effect: "Draws one proverb and prepends it to call history."
+    must_preserve: true
+  - source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:126"
+    effect: "Marks/unmarks a cell and checks row, column, or full-board wins."
+    must_preserve: true
+branches:
+  - source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:69"
+    condition: "hasBingo"
+    behavior: "No further draw is allowed."
+    must_preserve: true
+  - source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:78"
+    condition: "Called proverb already exists"
+    behavior: "Recursively draw another proverb."
+    must_preserve: true
+  - source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:135"
+    condition: "All cells marked"
+    behavior: "Set bingo and publish completion status."
+    must_preserve: true
+  - source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:149"
+    condition: "Complete row or column before line is shown"
+    behavior: "Set line and publish line status."
+    must_preserve: true
+error_paths:
+  - source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:98"
+    trigger: "Random draw or board data error"
+    outcome: "Log error and release loading state."
+    contract: "No target HTTP status contract is specified."
+    must_preserve: false
+concurrency:
+  model: event-loop
+  tx_boundary:
+    source_loc: "frontend/src/app/features/bingo/bingo-board.component.ts:68"
+    scope: "Client-side draw and mark state; no server transaction."
+    isolation: "not applicable"
+    must_preserve: true

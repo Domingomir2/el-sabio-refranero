@@ -1,0 +1,57 @@
+contracts:
+  - name: random challenge
+    unit: sabio-board
+    type: rest
+    stability: frozen
+    source_loc: "backend/src/main/java/com/elsabiorefranero/backend/controller/ProverbController.java:19"
+    contract:
+      method: "GET"
+      path: "/api/proverbs/random-challenge"
+      request: "none"
+      response: "{proverbText: string, options: string[], correctAnswer: string}"
+      error: "No HTTP error contract observed; frontend fallback supplies one proverb"
+      auth: "Spring Security permitAll"
+    target_contract:
+      method: "Observable<ProverbChallenge>"
+      notes: "Local browser service must expose the same-shaped challenge object and preserve fallback."
+    semantic_divergence: []
+
+  - name: roll dice
+    unit: sabio-board
+    type: rest
+    stability: frozen
+    source_loc: "backend/src/main/java/com/elsabiorefranero/backend/controller/GameController.java:23"
+    contract:
+      method: "POST"
+      path: "/api/game/roll-dice"
+      request: "{currentPosition: number}"
+      response: "{diceRoll: number, previousPosition: number, newPosition: number, message: string}"
+      error: "Frontend displays 'Error al procesar la jugada.'"
+      auth: "Spring Security permitAll"
+    target_contract:
+      method: "Observable<DiceRollResult>"
+      notes: "Browser-local operation must return DiceRollResult-compatible data."
+    semantic_divergence:
+      - field: "newPosition"
+        issue: "Backend adds random 1–6; browser must reproduce a 1–6 client-side roll."
+        source_loc: "backend/src/main/java/com/elsabiorefranero/backend/controller/GameController.java:27"
+
+  - name: random proverbs
+    unit: global
+    type: rest
+    stability: frozen
+    source_loc: "backend/src/main/java/com/elsabiorefranero/backend/controller/ProverbController.java:26"
+    contract:
+      method: "GET"
+      path: "/api/proverbs/random?limit={limit}"
+      request: "limit query parameter"
+      response: "ProverbChallengeDto[]"
+      error: "Frontend handlers leave loading false or show no fallback"
+      auth: "Spring Security permitAll"
+    target_contract:
+      method: "Observable<Proverb[]>"
+      notes: "Browser-local sampling must honor limit and shuffle without a network call."
+    semantic_divergence:
+      - field: "id"
+        issue: "Challenge DTO omits id; riddles use the entity DTO/id shape instead."
+        source_loc: "frontend/src/app/core/models/proverb.model.ts:1"

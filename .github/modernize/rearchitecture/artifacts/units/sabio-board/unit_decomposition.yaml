@@ -1,0 +1,7 @@
+unit: sabio-board
+commit: false
+candidate_splits:
+  - id: "frontend/src/app/features/game/sabio-game.component.ts:141"
+    drivers: [execution_model_split, concern_split]
+    rationale: "Dice movement and challenge resolution are distinct side-effect sequences; the modal is already a separate component."
+    source_slice: {file: frontend/src/app/features/game/sabio-game.component.ts, lines: [141, 216]}

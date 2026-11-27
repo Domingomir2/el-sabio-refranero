@@ -1,0 +1,7 @@
+unit: bingo
+commit: false
+candidate_splits:
+  - id: "frontend/src/app/features/bingo/bingo-board.component.ts:35"
+    drivers: [concern_split]
+    rationale: "Board generation and win-state evaluation could become separate services, but the current component scope remains usable."
+    source_slice: {file: frontend/src/app/features/bingo/bingo-board.component.ts, lines: [35, 157]}

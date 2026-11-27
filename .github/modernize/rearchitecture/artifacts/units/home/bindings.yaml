@@ -1,0 +1,9 @@
+unit: home
+bindings:
+  - type: route-declaration
+    name: "/home"
+    source_loc: "frontend/src/app/app.routes.ts:14"
+    target: "HomeComponent"
+    must_appear_in_target: true
+    notes: "Root layout renders home as a child route."
+runtime_config: []

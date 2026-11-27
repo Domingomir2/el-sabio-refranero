@@ -1,0 +1,34 @@
+unit: sabio-board
+side_effects:
+  - source_loc: "frontend/src/app/features/game/sabio-game.component.ts:141"
+    effect: "Rolls 1–6, advances or rejects movement, and changes active player state."
+    must_preserve: true
+  - source_loc: "frontend/src/app/features/game/sabio-game.component.ts:205"
+    effect: "Failure returns active player to previous square and advances the turn."
+    must_preserve: true
+branches:
+  - source_loc: "frontend/src/app/features/game/sabio-game.component.ts:153"
+    condition: "newPosition <= 47"
+    behavior: "Advance and increment turn count; square 47 declares the winner."
+    must_preserve: true
+  - source_loc: "frontend/src/app/features/game/sabio-game.component.ts:163"
+    condition: "newPosition > 47"
+    behavior: "Reject movement and retain the player on the prior position."
+    must_preserve: true
+  - source_loc: "frontend/src/app/features/game/sabio-game.component.ts:173"
+    condition: "Not won and active position is a special square"
+    behavior: "Open a random proverb challenge modal."
+    must_preserve: true
+error_paths:
+  - source_loc: "frontend/src/app/features/game/sabio-game.component.ts:184"
+    trigger: "Roll or challenge HTTP/data error"
+    outcome: "Display 'Error al procesar la jugada.' and stop rolling."
+    contract: "Browser service must leave UI in a recoverable state."
+    must_preserve: true
+concurrency:
+  model: event-loop
+  tx_boundary:
+    source_loc: "frontend/src/app/features/game/sabio-game.component.ts:141"
+    scope: "One active-player mutation sequence; no server transaction."
+    isolation: "not applicable"
+    must_preserve: true
