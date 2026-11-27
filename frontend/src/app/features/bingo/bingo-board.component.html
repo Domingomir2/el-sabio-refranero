@@ -32,7 +32,8 @@
           [class.actual]="testActual(cell)"
           (click)="toggleCell(cell)"
         >
-          <p class="cell-text">{{ cell.proverb?.id }} {{ cell.proverb?.proverbText }}</p>
+          <span class="cell-number">{{ cell.proverb?.id }}</span>
+          <p class="cell-text">{{ cell.proverb?.proverbText }}</p>
           @if (cell.marked) {
           <span class="stamp">✔</span>
           }
