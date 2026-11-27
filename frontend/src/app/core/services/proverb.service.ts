@@ -44,8 +44,14 @@ export class ProverbService {
 
   validateAnswer(proverbId: number, hiddenWord: string): Observable<ValidationResponse> {
     const proverb = this.proverbs.find((candidate) => candidate.id === proverbId);
-    const normalizeAnswer = (value: string) => value.trim().replace(/\s+/g, ' ').toLocaleLowerCase('es');
-    const correct = !!proverb && normalizeAnswer(hiddenWord) === normalizeAnswer(proverb.correctAnswer);
+    const normalizeAnswer = (value: string) =>
+      value.trim().replace(/\s+/g, ' ').toLocaleLowerCase('es').replace(/[.,;:!?¿¡…]+$/u, '');
+    const normalizedInput = normalizeAnswer(hiddenWord);
+    const normalizedCorrectAnswer = proverb ? normalizeAnswer(proverb.correctAnswer) : '';
+    const finalWord = normalizedCorrectAnswer.split(' ').pop();
+    const correct = !!proverb && (
+      normalizedInput === normalizedCorrectAnswer || normalizedInput === finalWord
+    );
 
     return of({
       correct,

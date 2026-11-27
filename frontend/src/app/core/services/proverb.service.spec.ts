@@ -54,4 +54,16 @@ describe('ProverbService', () => {
     expect(incorrect.correct).toBe(false);
     expect(incorrect.message).toContain('A donde va the gente.');
   });
+
+  it('accepts the missing final word as well as the complete ending', async () => {
+    const word = await firstValueFrom(service.validateAnswer(2, 'BIENES'));
+    const wordWithPunctuation = await firstValueFrom(service.validateAnswer(2, 'bienes.'));
+    const completeEnding = await firstValueFrom(service.validateAnswer(2, 'Año de bienes.'));
+    const incorrect = await firstValueFrom(service.validateAnswer(2, 'nieves'));
+
+    expect(word.correct).toBe(true);
+    expect(wordWithPunctuation.correct).toBe(true);
+    expect(completeEnding.correct).toBe(true);
+    expect(incorrect.correct).toBe(false);
+  });
 });
